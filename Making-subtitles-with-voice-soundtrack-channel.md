@@ -1,5 +1,3 @@
-# Making subtitles with voice soundtrack channel
-
 With TEN 1.1.0, you are now able to make subtitles much easier with the new voice soundtrack channel. this tutorial teaches you how to do that.
 
 ## Part 1: Downloading Subtitle edit
