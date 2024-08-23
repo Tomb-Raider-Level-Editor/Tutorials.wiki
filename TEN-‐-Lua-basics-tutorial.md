@@ -25,9 +25,6 @@ Hi, and welcome to the basics of Lua! This page will launch straight to the poin
 If you feel familiar enough with the material and would like to learn more complex and in-depth stuff about Lua, check out the official documentation:
 https://www.lua.org/pil/contents.html
 
-If you feel ready to create interesting setups for your TombEngine level, check out the scripting tutorial:
-https://github.com/Stranger1992/Tomb-Engine-Demo-Levels/wiki/Example-Lua-Scripts
-
 Let's start! :)
 
 <a name="1"></a>
