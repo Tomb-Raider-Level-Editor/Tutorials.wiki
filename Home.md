@@ -23,6 +23,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - [Pro Lighting](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Pro%E2%80%90Lighting)
 - [Creating Static main menu like in TR1-3](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Creating-Static-main-menu-like-in-TR1%E2%80%903)
 - [Infinite Boulder setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Infinite-Boulder)
+- [Making Custom Font](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-Making-Custom-Fonts)
 - [Soft Collision for Static objects setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Soft-Collision-for-static-objects)
 - [Doppleganger setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-Doppelganger-setup)
 - [Sophia Leigh Setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Sophia-Leigh-setup)
