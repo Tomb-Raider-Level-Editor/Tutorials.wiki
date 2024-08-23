@@ -9,3 +9,4 @@ This wiki's aim is to be the go-to resource for everything related to TRLE. It w
 - [Editor usage](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TRLE-Tutorials): These tutorials cover the usage of different editors to build a level.
 ## Tomb Engine
 - [Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Exploring-the-TEN-workflow)
+- [Lua Basics Tutorial](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-%E2%80%90-Lua-basics-tutorial)
