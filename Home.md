@@ -20,6 +20,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - [Node Editor Tutorial](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-%E2%80%90-Node-editor-Tutorial)
 - [Lua Basics Tutorial](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-%E2%80%90-Lua-basics-tutorial)
 - [Making Subtitles with voice soundtrack channel](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Making-subtitles-with-voice-soundtrack-channel)
+- [Pro Lighting](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Pro%E2%80%90Lighting)
 - [Creating Static main menu like in TR1-3](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Creating-Static-main-menu-like-in-TR1%E2%80%903)
 - [Infinite Boulder setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Infinite-Boulder)
 - [Soft Collision for Static objects setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Soft-Collision-for-static-objects)
