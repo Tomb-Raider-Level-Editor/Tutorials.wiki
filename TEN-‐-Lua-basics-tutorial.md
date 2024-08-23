@@ -1,9 +1,9 @@
 # Lua basics
 _By Kubsy_
 
-For Squidshire's TEN documentation and API: https://tombengine.github.io/
+For TEN documentation and API: https://tombengine.github.io/
 
-Note: if you notice any errors (grammar, code mistakes etc) or you have any suggestions to improve the tutorial, let me know on TombRaiderForums: https://www.tombraiderforums.com/member.php?u=59950 and I will amend the tutorial when I have time. :)
+Note: if you notice any errors (grammar, code mistakes etc) or you have any suggestions to improve the tutorial, let me know on TombRaiderForums: https://www.tombraiderforums.com/member.php?u=59950 or on Discord (TRCustoms Discord Server - I am present there) and I will amend the tutorial when I have time. :)
 
 Hi, and welcome to the basics of Lua! This page will launch straight to the point teaching you basic programming theory to get you started making Lua scripts for TombEngine.
 
