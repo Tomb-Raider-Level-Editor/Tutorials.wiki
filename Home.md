@@ -18,6 +18,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - [Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Exploring-the-TEN-workflow)
 - [How to start building a project and a new level](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-How-to-start-building-a-new-project,-a-new-level)
 - [Node Editor Tutorial](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-%E2%80%90-Node-editor-Tutorial)
+- [Ammo Counter](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-Ammo-Counter-2.0)
 - [Lua Basics Tutorial](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-%E2%80%90-Lua-basics-tutorial)
 - [Making Subtitles with voice soundtrack channel](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Making-subtitles-with-voice-soundtrack-channel)
 - [Pro Lighting](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Pro%E2%80%90Lighting)
