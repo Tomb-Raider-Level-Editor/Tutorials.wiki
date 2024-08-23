@@ -80,7 +80,7 @@ NOTE: You still need to play the audio in voice channel!
 
 However, this comes with certain limitations, because the volume boxes need to be adjusted so that the text can appear, especially if you have cutscenes in your level, considering that volume boxes cannot span across the room (as of TE 1.7 they now can by checking the checkbox at the bottom left of the volume window ). You are probably good to go with the Lua way so it works in all 100% cases.
 
-# Frequently Asked Questions (Optional section - updated regularly)
+## Frequently Asked Questions (Optional section - updated regularly)
 
 Q: My subtitles are not displaying the final line for some reason. What should I do?
 
