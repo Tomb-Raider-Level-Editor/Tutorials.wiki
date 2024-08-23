@@ -58,7 +58,7 @@ end
 
 This is a relatively simple block of code, what it does it the variable subtitle will fetch the subtitle text from .srt file IF and only IF the soundtrack is playing in a Voice channel. Then it displays it if something was found. Otherwise it won’t display.
 
-*Note: keep the 1/30 in the ShowString, otherwise if you put 1 second then the string will overlay on each other every frame, and you will get 30 similar strings, resulting in an extremely oversaturated string*
+**Note: keep the 1/30 in the ShowString, otherwise if you put 1 second then the string will overlay on each other every frame, and you will get 30 similar strings, resulting in an extremely oversaturated string**
 
 Now go to Tomb Editor event set and insert a new event set with a node to play soundtrack in voice channel:
 
