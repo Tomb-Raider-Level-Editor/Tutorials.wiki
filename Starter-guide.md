@@ -12,18 +12,12 @@ TEN is an engine built by the community. It offers modernized graphics and is ab
 # Level editors
 ## Tomb Editor (TE)
 TE was created by a team of community members lead by MontyTRC. It is an editor built from scratch to run smoothly on modern systems. It is capable of creating levels for all classic engines, TRNG, and the only editor capable of producing TEN levels. It renders the previous editors completely obsolete.
-### Tutorials
-- [TRLEBuilders' Basic Guide](https://www.youtube.com/playlist?list=PLG66PAKq0p9yvuXtfuDEJKawcMoUkmoSU)
-- [Lees Play's TombEngine Tutorial](https://www.youtube.com/playlist?list=PLqpJw6yAADNh1FGs6pIZT1G4LU2Brw4N1)
-- [CopperCandyUK Gaming's Tutorial](https://www.youtube.com/playlist?list=PLWs8a3ZA-jQcX0YuFfDiyAf1lOlKtwslf)
 
 ## Next-Generation Level Editor (NGLE)
 NGLE was created by Paolone, a community member. It produces levels for the patched TRNG engine. It is superseded by TE.
-### Tutorials
-- [AgentXP's Tutorial](https://www.youtube.com/playlist?list=PLIhn_WbUXokEcSObMqFh36IxOk807axYf)
-- [Roli's Tutorial for Beginners](https://www.youtube.com/watch?v=nX6dJhT7WvM)
 
 ## Winroomedit
 This is the official editor used by Core Design, it can produce levels for the TR4 engine. In this day and age, it is considered completely obsolete as other editors are capable of everything it can do.
+
 ## Dxtre3d
 This is an editor created by Turbo Pascal, a community member. It is able to produce levels for all classic engines.
