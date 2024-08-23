@@ -12,7 +12,7 @@ Let’s get started.
 For this way to work you need to have:
 - Sophia leigh in your wad (SOPHIA_LEIGH_BOSS)
 - AI_X1 nullmesh
-- Modified ENERGY_BUBBLES (you can find them here: [(https://github.com/TombEngine/Resources](https://tombengine.com/docs/resource-downloads/) by downloading Sophia Leigh wad pack)
+- Modified ENERGY_BUBBLES (you can find them here: [https://github.com/TombEngine/Resources](https://tombengine.com/docs/resource-downloads/) by downloading Sophia Leigh wad pack)
 
 The 1st we will do is to setup our map. So create new rooms (or create a new level if you wish) and start building your room. I have designed my room like this:
 
