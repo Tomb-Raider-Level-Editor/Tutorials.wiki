@@ -5,9 +5,7 @@ Tomb Raider Level Editor (TRLE) is a set of tools used to create levels for the 
 This wiki's aim is to be the go-to resource for everything related to TRLE. It will house all known tutorials that will help anyone, whether they're just starting or an experienced level builder. This wiki is a community-driven project, so we encourage contributions from anyone with passion for growing the community. If you would like to be a contributor, please let us know!
 # Tutorial index
 ## Basics
-### [Starter guide](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Starter-guide)
-Different TRLE tools and engines offer different capabilities, so it is up to you to choose what you want to work with. You will find a list of engines and editors to help you choose what you're looking for.
-### [Editor usage](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TRLE-Tutorials)
-These tutorials cover the usage of different editors to build a level.
+- [Starter guide](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Starter-guide): Different TRLE tools and engines offer different capabilities, so it is up to you to choose what you want to work with. You will find a list of engines and editors to help you choose what you're looking for.
+- [Editor usage](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TRLE-Tutorials): These tutorials cover the usage of different editors to build a level.
 ## Tomb Engine
-[Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Exploring-the-TEN-workflow)
+- [Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Exploring-the-TEN-workflow)
