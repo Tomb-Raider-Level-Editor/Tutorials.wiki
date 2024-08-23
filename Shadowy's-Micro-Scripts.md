@@ -141,7 +141,7 @@ end
 ```
 This function explains how you can have a random spawn function for enemies
 
-# Give Item conditions
+## Give Item conditions
 ```lua
 LevelFuncs.OnLoad = function() end
 LevelFuncs.OnSave = function() end
@@ -212,7 +212,7 @@ end
 ```
 Take this one with a grain of salt, because it's abusable
 
-# Diary System (WIP)
+## Diary System (WIP)
 
 ```lua
 C_WHITE = Color.new(255,255,255)
