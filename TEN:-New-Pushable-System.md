@@ -1,7 +1,5 @@
 **Original tutorial by Adngel on TEN Discord Server**
 
-# Pushing TEN Boundaries: A Pushable Saga
-
 Greetings, builders! Today, let's dive into the core of pushable objects.
 
 ![00](https://github.com/user-attachments/assets/7c3bb5d1-ad94-43b6-a3ba-ffd380a2533a)
