@@ -1,19 +1,4 @@
-# Node Editor tutorial
-
-Hi!
-
-This thread will focus on everything about node editor! This includes: getting familiar with node editor interface, understand action/conditional nodes and how to use them, and any other tutorials created by either me or other users 
-
-If you have suggestions or questions you can ask them on Discord (TRCustoms Discord server or TEN Discord server)
-
-Table of Contents
-- Chapter 1 - What is node editor?
-- Chapter 2 - Understanding Volume Trigger window
-- Chapter 3 - Understanding nodes
-- Chapter 4 - Understanding nodes: advanced
-
-Update log
-- Added extra info in chapter 4 about conditional nodes and action nodes. (17.12.2022)
+**Written by Kubsy**
 
 ## What is node editor?
 
