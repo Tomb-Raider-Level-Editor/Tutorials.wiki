@@ -16,3 +16,4 @@ This wiki's aim is to be the go-to resource for everything related to TRLE. It w
 - [Doppleganger setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-Doppelganger-setup)
 - [TEN new pushable system](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-New-Pushable-System)
 - [Shadowy's Micro scripts for use in TEN](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Shadowy's-Micro-Scripts)
+- [Sophia Leigh Setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Sophia-Leigh-setup)
