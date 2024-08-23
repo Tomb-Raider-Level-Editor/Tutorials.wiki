@@ -111,3 +111,152 @@ properties!)
 **And last but not least! The scene itself:**
 
 ![user59950_pic16276_1686501813](https://github.com/user-attachments/assets/e2e9729d-9847-49c8-9845-91d28520fd20)
+
+This is where all of your nodes will reside. The scene can be moved with right-mouse and you can also selected multiple nodes with ctrl+click or by click and drag along the nodes.
+
+Next tutorial will focus on nodes and creating a simple event.
+
+## Understanding Nodes
+
+This tutorial will go over spawning nodes into our scene, understanding the difference between conditional and action node and some handy shortcuts/info.
+
+First of all let's create a new event set. Go to the Event Set column and press the add sign which will create a new event set. It should look like this:
+
+![user59950_pic16264_1686501748](https://github.com/user-attachments/assets/7a62746c-b4c6-4694-a3a3-525acb06de7b)
+
+now you can name it if you'd like: go to the Event set name and rename it to something. I renamed mine to "Haha some event set". This will of course be reflected to the event set on the event set column
+
+![user59950_pic16281_1686501841](https://github.com/user-attachments/assets/c93123b0-526d-498e-9e3b-54ebb34d6e62)
+
+Now we can go explore the fun stuff and spawn our first nodes. Go to the bottom bar of the window and add an action node and a conditional node, the default action and conditional node will be spawned (if you spawn 2 of them then they will be linked already however if they are not then just link them by dragging from the bottom of the dotted grey area of the node).
+
+![user59950_pic16271_1686501797](https://github.com/user-attachments/assets/b4336cd9-10dc-4d07-a863-43723558a874)
+
+As you can see we have a node called "Action 1" and conditional node called "if 1" what is the difference?
+
+Well an action node is a node which will do some **action** in the above screenshot it is flash screen. In each action node you have a bunch of **properties** that you can manipulate so for flash screen you can change the colour and intensity of the flash. **Hint: you can hover your mouse at the different properties and they will tell you what they customize!!**
+
+Conditional node is basically an **"if statement"** so in the above example, the flash screen would trigger if a player presses forward. Conditional nodes have **"then else" connectors** which means **if that conditional node is true then trigger these action nodes. If not then trigger other action nodes.**
+
+Consider this:
+
+![user59950_pic16278_1686501826](https://github.com/user-attachments/assets/5ce7d93f-bd2a-4afd-897d-a73d5ee0b7ca)
+
+if the key "forward" is hit, then flash the screen. If not then shake the camera. Of course this would work if you have these nodes on "when inside" volume event!
+
+Of course you can access many different nodes by clicking at the dropdown tab.
+
+However, in my opinion, a much better and clean way to choose nodes is by right-clicking at the dropdown list. Which would give you a detailed explanation of what this node does and split into sections:
+
+In some of the nodes you may see a moveable called "volume activator" for example in the distance check node:
+
+A volume activator is **any moveable or static passing through the volume**. This is particularly useful if you do not mind any moveable (for this distance check node) to pass through this volume and compare distance to eachother. But you must remember to check relevant activators at the bottom of the window!
+
+However if you want specific moveables, cameras, statics to trigger volume. You can press the dropdown the menu and select specific moveables.
+
+In this case, compare Lara against small scorpion.
+
+![user59950_pic16269_1686501783](https://github.com/user-attachments/assets/e1691f9c-342b-4742-a04a-9a0705cf6c92)
+
+What this conditional node means?
+
+- "Equal" - if the distance is equal to (there's many comparisons - less than, more than etc to select)
+- "0" - value to check the distance. Can be any number
+- "All dimensions" - check the distance from any direction (vertical, horizontal, diagonal etc. You can also select "horizontal only")
+- Moveables - compare distance Lara against small scorpion.
+
+**Very useful hint: You can click and drag moveables from 3D view of TE to the Node editor scene itself.**
+
+this video shows dragging SETH moveable from 3D view to node editor scene:
+
+https://streamable.com/e2q386
+
+**you can also overwrite to an existing node (if applicable):**
+
+https://streamable.com/9i8kgp
+
+## Understanding nodes: Advanced
+
+In the last section we discovered nodes. We learned what are action and conditional nodes where each have different properties. However we did not discover 2 useful functions that can be useful, and those are: **Nested conditional nodes** and **exporting node scene to written Lua**.
+
+### Nested Conditional nodes
+
+Reminder: conditional nodes are nodes which act like an "If-statement" it will trigger depending on the condition.
+
+Here, we can also nest them to create more complex events depending on what the player will do.
+
+Consider this node scene:
+
+![user59950_pic16263_1686501748](https://github.com/user-attachments/assets/de58860f-670d-4c57-803e-540a89022a57)
+
+we have 2 conditional nodes which control different nodes in a different scope (i.e, "key is held" is not able to trigger the health text because it can't really see, but the "moveable health check" can!)
+
+**note: for key stuff it is recommended to select "While inside" event as it checks each game frame!**
+
+What is happening is this:
+
+- if a player is holding forward, it will trigger the text with "You are pressing forward" with attributes like shadow, black colour etc.
+
+- It will then go to another conditional node to check Lara's health (note: I accidentally put "Volume activator which will check any moveable's health :P) if it's more than 500, it triggers the node on the left hand side, if not then it triggers the node on the right hand side.
+
+- however if the player is not holding forward then the nodes on the left hand side each game frame and triggers the right hand side node which is "you're not pressing forward at the moment".
+
+Hopefully that gives you a clear idea of nodes in general, they can become really powerful and give a huge gameplay enhancement with some creativity 🙂
+
+### Some other useful stuff with conditional nodes
+
+There are other things you can do with conditional nodes. In the previous example, the 2 conditional nodes are connected together, however you could have 2 unconnected conditional nodes so they work independently (in fact you can have as many conditional nodes as you can in the scene itself!)
+
+consider this slightly modified example:
+
+![user59950_pic16262_1686501748](https://github.com/user-attachments/assets/495c6195-e030-41f7-8ef2-48bca1691486)
+
+We now have split 2 conditional nodes so they work independently. This means that even if you don't press forward, then the health check conditional node will still trigger.
+
+**note: the conditional nodes will trigger in order of appearance, so the top most conditional node will trigger and then traverse downwards to check for conditional/action nodes**
+
+### Independent action nodes
+
+Consider this again modified example:
+
+![user59950_pic16284_1686501850](https://github.com/user-attachments/assets/5eaf50ee-3045-43ba-8d25-7d5099641356)
+
+the conditional node exists for holding the key, however you also have an action node (Which I call an "independent action node") that is not connected to the conditional node and thus will always trigger no matter what.
+
+### Exporting node scene to written Lua
+
+Even though you can do most of the stuff in the nodes itself, there are a few problems.
+
+What if you would like to trigger stuff when the game starts? Or even on load?? when saving??? Or even on exit like you can with written lua???? Well thankfully you can do that 
+
+Remember this button?
+
+![CYSQIxd](https://github.com/user-attachments/assets/1a7b2ff8-3b29-4431-99da-0713c17889bf)
+
+well you can use it to export stuff from the scene into written lua and then paste it to your .lua file. Let's do that!
+
+First put the node that you would like to be exported to the scene, In this case I chose the inventory node to provide the player with a crowbar at the start:
+
+![user59950_pic16283_1686501850](https://github.com/user-attachments/assets/163cdd47-5297-400d-b8f5-d3ed15112d85)
+
+Hit the "export lua script to clipboard" and the following message should appear:
+
+![user59950_pic16275_1686501813](https://github.com/user-attachments/assets/5be5a4ea-ea34-4231-b60a-00c4939147f8)
+
+that means the written lua behind the node has been copied and saved to your clipboard on your computer great! We can now paste it to the .lua file so enter your level .lua script and paste this to the "OnStart" function.
+
+![user59950_pic16273_1686501797](https://github.com/user-attachments/assets/e2151096-f7f5-4abd-b111-6d0c0b1c897f)
+
+now this may seem complicated at first however it is not! Let's look at each part.
+
+"LevelFuncs.ExportedNodeFunction = function(activator)"
+
+this basically means you are making a level function named "ExportedNodeFunction" (to indicate it was exported from node but you can rename and you shouldn't have problems).
+
+activator means who can activate the function?
+
+"LevelFuncs.Engine.Node.AddInventoryItem(TEN.Objec ts.ObjID.CROWBAR_TEM, 1)"
+
+this accesses the node that you exported and inserted into lua. in this case the crowbar will be added to your inventory on start of the game (if you did put it in the OnStart function)
+
+**Note: the above example might be obsolete now, as the recent TEN version have now introduced global events which acts similarly to node editor but for events like: Onstart, OnSave etc. Covered later but if you want to have a play around then at the top navigation bar of Tomb Editor, go to Edit then select "Edit global event sets..." the rules from this tutorial apply to global event sets too.**
