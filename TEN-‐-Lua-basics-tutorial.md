@@ -1,7 +1,5 @@
 **Written by Kubsy**
 
-# Lua basics
-
 For TEN documentation and API: https://tombengine.github.io/
 
 Hi, and welcome to the basics of Lua! This page will launch straight to the point teaching you basic programming theory to get you started making Lua scripts for TombEngine.
