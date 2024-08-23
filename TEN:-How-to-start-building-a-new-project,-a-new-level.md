@@ -82,5 +82,84 @@ The first page of a new panel opens up (General Information):
 
 After that, the little window in the middle of this first page shows that a subfolder in the general project folder will be created as the main folder of this project, having the project name.
 
-- The engine type you choose now is naturally Tomb Engine
+- The engine type you choose now is naturally Tomb Engine.
+
 ![1](https://github.com/user-attachments/assets/cd120358-8e87-469a-8629-d9c7109ce782)
+
+Now click on “Next” button to continue the procedure on the next page of the panel (Extra Options).
+I suggest changing nothing here. Which means level map files will be handled in a folder called "Levels", which is a subfolder in the main folder of the project. (I mean, this is the default place for level map files, and you, the beginner probably should keep it like this.)
+
+Now click on "Create" button here, then look at the increasing bar at the bottom of the panel.
+When the bar is at 100 %, then you get a message that the project has been successfully created.
+
+![2](https://github.com/user-attachments/assets/165f5023-19eb-4444-9a2f-8a35a63ddfc2)
+
+Click on the message - which closes this panel, so you will see TIDE Start page again.
+
+The window of this page was empty so far, but now you can identify here this freshly-created project, in its row. (Later, having more than one project in TIDE, they will be all listed here, in their own rows.)
+
+![3](https://github.com/user-attachments/assets/c7480a35-f631-4b2c-963a-2a560481c2fe)
+
+And this project main folder has been also created on the selected route, with the basic contents a TEN project should have. (Including Levels folder - still being empty - in that default position.)
+
+![4](https://github.com/user-attachments/assets/c295c48b-a103-48bd-8a05-5e5373f4180e)
+
+So that very first TEN project exists at last.
+If its row is selected (highlighted) on TIDE Start page, that naturally means this is the project you are actually working on in TIDE.
+Double-click on that row (or click on "Open selected button" below), so the project opens in TIDE, you will be able to work on it. Each project opened in TIDE has more pages, now you can see its Level Manager page. (See the panel header which names the current project.)
+Now click on the red arrow in the upper left corner of the page, to go back to TIDE Start page, closing this project now in TIDE.
+
+----------
+
+Notes:
+- Use spaces only in the names which could be created even (or only) by the automatism of Tomb Editor pack. (Like “Lara’s Newest Adventures”.) But you’d better ignore them in other names, which can be created only by you. (Like “My_Tomb_Raider_projects”.)
+This is true for any names using Tomb Editor.
+
+- If you are sure that you are working on only one project currently, then tick "Remember project selection on next startup" option on TIDE Start page, just before opening this project there.
+After this, each time when you launch TIDE, it will open not on Start page, but on Level Manager page of this project.
+
+- If you refreshed your Tomb Editor pack (as I said above), then the freshest Tomb Engine version will be valid only for projects which are created AFTER this update.
+So TEN projects existing at this update keeps the TEN version they have. That is why you need to refresh TEN version, one by one for each single existing project, after TE update: open the project in TIDE (like this one with "TEN New Project" name), and then click on Update button at the header of Level Manager page.
+
+![5](https://github.com/user-attachments/assets/816f7530-d083-420a-8c41-32c1dc03ad8a)
+
+- Below that red arrow you can find the side task bar of TIDE. If a project is open in TIDE, you will always see it, whatever page is just seeable here for that project.
+
+  - The topmost four icons here is for this project. Click on one to open the given page of the project. From above: Level Manager page, Scripting Studio, plugin page (unavailable for TEN, which is not using plugins), Miscallenous Functions&Properties.
+(You can change some parameters on Miscallenous Functions&Properties page, if you want, but it is not necessary now. I mean, the routes here are we have just defined, the default game icon works properly now, the splash screen image isn't defined here yet - but the game will run nicely even without it. Etc.)
+
+![18](https://github.com/user-attachments/assets/be650b25-3a7c-48ae-841d-f107217247cf)
+
+   - The lower icons are to open the programs of Tomb Editor, and the project main folder.
+   - Click on "+" icon to add more icons to the side bar (even for non-related things like Word or Excel), or right-click on the icon to remove it.
+   - Even if you customize the bar with the "+" icon, the bar will be the same for each projects of TIDE.
+
+- If you want to rename a project of TIDE, then it is the recommended procedure for the proper execution (to have the proper name both in TIDE and the project main folder):
+
+1) Select the row of the project on TIDE Start page.
+2) Right click on it to open a menu panel, then select "Rename project" there. "Rename Project" panel opens up.
+
+![6](https://github.com/user-attachments/assets/4cf8b65e-c41e-4505-9c79-a0c0e8c4490c)
+
+3) Tick "Rename project directory as well" on the panel.
+4) Write the new name on the panel, then click on Apply.
+
+- If you want to delete a project of TIDE, then it is the recommended procedure for the proper execution:
+
+1) Select the row of the project on TIDE Start page.
+2) Hit Delete key to remove that row.
+3) Now you can delete the main folder of the project (as usual).
+
+- If you want to relocate a project of TIDE, then it is the recommended procedure for the proper execution:
+
+1) Select the row of the project on TIDE Start page.
+2) Hit Delete key to remove that row.
+3) Relocate (cut/paste) the main folder of the project, on a new route (as usual).
+4) Click on “Open a .trproj file” button on TIDE Start Page.
+5) Select the file with TRPROJ extension, in the main folder of the project.
+6) The project row is restored on TIDE Start page.
+
+Naturally it is also the way to add an existing project main folder to TIDE, if it has never been in your TIDE yet. (Eg. a friend of yours gives you this folder.)
+If that TRPROJ file is missing for some reason, then click on “Import project using a .exe file” button on TIDE Start page after the relocation, and select the PLAY.exe file in the main folder of the project.
+
+- As you can see eg. on the image about Miscallenous Functions&Properties page, routes sometimes won't be described by the folder names. Eg. you can see a ProjectDirectory tag there. But it doesn't matter, these tags are the same as if the route were described there by folder names.
