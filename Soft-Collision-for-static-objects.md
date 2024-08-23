@@ -91,9 +91,8 @@ will become:
 ```lua
 for _, staticSlot in pairs(staticSlots) do
         local statics = GetStaticsBySlot(staticSlot)
-end of note
-
 ```
+
 ```lua
 for _, static in pairs(statics) do
             static:SetSolid(false)
