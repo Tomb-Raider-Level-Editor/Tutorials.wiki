@@ -4,9 +4,16 @@ Tomb Raider Level Editor (TRLE) is a set of tools used to create levels for the 
 # What's this wiki for?
 This wiki's aim is to be the go-to resource for everything related to TRLE. It will house all known tutorials that will help anyone, whether they're just starting or an experienced level builder. This wiki is a community-driven project, so we encourage contributions from anyone with passion for growing the community. If you would like to be a contributor, please let us know!
 # Tutorial index
+Below you will find many tutorials that have been sourced from various websites. The structure is based on Titak's indexing of TR forums tutorials, so special thanks to her!
 ## Basics
 - [Starter guide](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Starter-guide): Different TRLE tools and engines offer different capabilities, so it is up to you to choose what you want to work with. You will find a list of engines and editors to help you choose what you're looking for.
 - [Editor usage](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TRLE-Tutorials): These tutorials cover the usage of different editors to build a level.
+## TRLE
+- Coming soon
+## TRNG
+- Coming soon
+## Tomb Editor
+- Coming soon
 ## Tomb Engine
 - [Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Exploring-the-TEN-workflow)
 - [Node Editor Tutorial](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-%E2%80%90-Node-editor-Tutorial)
@@ -19,3 +26,7 @@ This wiki's aim is to be the go-to resource for everything related to TRLE. It w
 - [TEN new pushable system](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-New-Pushable-System)
 - [Shadowy's Micro scripts for use in TEN](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Shadowy's-Micro-Scripts)
 - [Changing string and coordinate of a pickup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-change-name-and-coordinate-of-Pickup-Inventory)
+## Dxtre3D
+- Coming soon
+## Other tools
+- Coming soon
