@@ -1,5 +1,3 @@
-# Creating Static main menu like in TR1-3
-
 Since Tomb Engine 1.2 has released, you are now able to display sprite objects, which also come with infinite possibilities. One of them is being able to make a static main menu screen like in TR1-3.
 
 **First of all, you need to create an empty title level (if you have not) just put 1 small room with pitch black ambience room.**
