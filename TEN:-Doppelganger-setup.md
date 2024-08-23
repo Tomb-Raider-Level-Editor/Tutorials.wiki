@@ -1,5 +1,3 @@
-#Doppelganger
-
 Ever wanted that doppelganger from TR1 to work in your levels? Well say no more! Doppelganger has been fixed for TEN 1.1.0.
 
 This tutorial shall explain how to set up the doppelganger, as well as the new TEN features such as: being able to use more than 1 doppelganger in your levels.
