@@ -13,6 +13,7 @@ This wiki's aim is to be the go-to resource for everything related to TRLE. It w
 - [Lua Basics Tutorial](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-%E2%80%90-Lua-basics-tutorial)
 - [Making Subtitles with voice soundtrack channel](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Making-subtitles-with-voice-soundtrack-channel)
 - [Creating Static main menu like in TR1-3](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Creating-Static-main-menu-like-in-TR1%E2%80%903)
+- [Soft Collision for Static objects setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Soft-Collision-for-static-objects)
 - [Doppleganger setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-Doppelganger-setup)
 - [Sophia Leigh Setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Sophia-Leigh-setup)
 - [TEN new pushable system](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-New-Pushable-System)
