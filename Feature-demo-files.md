@@ -324,6 +324,7 @@ Using the new fixing you can remove that bug and so you can use freely the fog d
 ## Harpoon and Frog-Man
 
 Download: [Harpoon.zip](https://github.com/user-attachments/files/16734616/harpoon.zip)
+
 UPDATE! Download New [Frogman](https://github.com/user-attachments/files/16734620/frogman_new.zip) (with new fixed collision boxes)
 
 ![image](https://github.com/user-attachments/assets/23ecfd56-febd-4298-a032-a813cff33165)
@@ -335,3 +336,223 @@ See also the script.txt of current demo.
 In this demo there is also another news of 1.2.1.8 dll: the Frog-man enemy (picture B).
 
 From 1.2.1.8 version you can also enable the beams of the Jeep (Picture C) or disable the beam of the sidecar. In both cases you can set these changes typing the OCB 1 in the jeep or the sidecar, while letting "0" as ocb these vehicles will work in common way.
+
+## Input Box and Static Mips
+
+Download: [plugin_obj_demo.zip](https://github.com/user-attachments/files/16734637/plugin_obj_demo.zip)
+
+Download: [inputbox_staticmip.zip](https://github.com/user-attachments/files/16734639/inputbox_staticmip.zip)
+
+![image](https://github.com/user-attachments/assets/ae023e18-be52-4405-87c3-1eea5924f377)
+
+In this InputBox-StaticMIP demo level, there is a demostration about usage of StaticMIP command to improve performances (and to reduce slow-down) when there are many static objects in same wide-scene.
+The idea is to create a bad-copy of some statics, chosen between that are in big quantity or for their high number of vertices or semitransaprent textures.
+The approach to use is different, in according with kind of static:
+- When the object has a squared shape, like furnitures or machinary, the best approach is to reduce automatically (using some 3d editor like metasequoia), the number of vertices, keeping about same shape and color pattern.
+- While, when the object has a particelar shape, like tree or plants (using transparent textures or a lot number of little meshes), it's necessary another approach...
+
+If our level has a sort of forest, with many trees and bushes, the risk of slowdown is very high, since dozen of statics with many vertices and transp textures, should be drawn in game in same moment.
+In this situation the StaticMIP command is the solution.
+Since, when the forest (or most of it) is very far at horizont, we'll see only the outline and pattern color of these (very far) trees, we can replace these plants with a bad-copy, to show only when they are at given (very far) distance from source view.
+To get this "only-outline shape and right colors" object, it should be better using a sort of sprite, rather a low-defined 3d object, since, in this last case, the change of branches outline it could be noticed also from far distance.
+Therefore, to solve the problem, we'll use another method: two crossed faces (doubleside faces) with painted over the shape of that plant.
+Since they (the plants) will be drawn in game only when they are very far, it will be not necessary that these bad copies had an high definition, since they will be, on screen, like a little colored spot, with a given contour.
+
+Credits for Teme9, creator of some plants used in this demo.
+
+## Jeep and Side-Car
+
+Download: [JeepBike.zip](https://github.com/user-attachments/files/16734641/jeepbike.zip)
+
+![image](https://github.com/user-attachments/assets/2edd2426-7ff5-4498-a014-33ec6f791367)
+
+The jeep and the side-car vehicles are not a big news in tomb raider level editor, anyway in this case the news is to may use both vehicles in same level.
+To realize this result you have to insert a script command to move jeep key in other slot, to avoid the overlapping with Nitrous Oxide Feeder item, used by sidecar.
+While for other conflict: the vehicle extra slot used to store lara animations for both vheicles, now you can place the lara animations for side-car in a new slot.
+In this way you can have both vehicles in same level.
+
+## Kayak
+
+Download: [Kayak.zip](https://github.com/user-attachments/files/16734643/kayak.zip)
+
+![image](https://github.com/user-attachments/assets/f6e47a39-7e0b-45e5-bd39-2adf3bb875c4)
+
+The kayak has been imported from Tomb Raider III, the Mudubu level.
+With kayak, differently by motor-boat and rubber-boat, it's possibile go down from rapids (Picture A).
+In this level you find two different types of rapids, with transparent waterfall (picture A), or opaque waterfall (picture B).
+
+You can set different OCB for kayak to enable some features, like "look-at" feature, mist effect on the rapids or in the normal moving.
+
+In this demo you find also an example of the new pool-whirl efffect (picture C), where Lara (with kayak, motorboat, rubber-boat, or stand-alone) could be sucked in it (picture D), killing her.
+
+Some OCB codes of kayak are used to enable new go-on-board custom animations.
+The speech is a bit complicated so if you are interested you should read carefully the OCB for kayak in OCB DESCRIPTION section of Reference panel of NG_Center program.
+
+Like for other demos, you can use all objects you find in enclosed wads.
+
+## Lightnings and Cutscenes
+
+Download: [Lightnings and Binoculars (Sources)](https://github.com/user-attachments/files/16734648/lightning.zip)
+
+Download: [Cutscenes and Demos - Binary, playable demo](https://mega.nz/file/mhRxBKxD#ue_xkP0j5l2lSfWUiR9zo8O1bzr_lA5XZE2ihoy78UY)
+
+![image](https://github.com/user-attachments/assets/d0967f7e-0e28-432b-896d-3275352b7cf4)
+
+The 1.2.2.7 release had a long production time and for this reason there is a very long history with fixing of many bugs, and many adding of new features.
+In this page there is only a little summary of these news.
+
+From 1.2.2.7 trng version, has been added the lightning effect.
+You can customize it in many ways: to do work it like lightnings from the sky in random way (A Picture), or like am electric conductor between two given points (B Picture).
+
+With 1.2.2.7 version you can also add background images to loading level screen, inventory screen and pause/options/statics screen (C Picture).
+
+There is a new customize for binocular (D Picture), where you can, other to add a new graphic/image mask, show infos about compass data, sextant (to discover vertical rotation of the view, zoom factor and sensory of lightness.
+More, you can set some flag, in binoculars customization, to modify the speed of zooming in/out and to increase the max zoom factor, from the old (about 4 x) to the new of 40x.
+
+There are many other new skills in 1.2.2.7 version, the most importants are the followings:
+
+* Added new setup window in tomb4.exe.
+Now you can start setup, keeping down the CTRL key while the game is starting up.
+In the setup windows there new emergency settings to fix problems with images, movies, slowing down or flickering.
+Some of these emergency settings are very important to fix troubles under Windows7/8 operative systems and images or FMVs.
+
+* Added some directive to NG Center to include files (#include), define temporary constants (#define), to get more clean and well-sorted the script.
+
+* In NGLE (new room editor) has been added a customizable new window where you can add buttons to reproduce skills about well-known commands of the program. Using buttons as shortcuts for keyboard or menu commands to get them more fast and easy.
+
+* In NG Center have been increased max number of occurences for many script commands: TriggerGroup, GlobalTrigger, Organizer ect.
+Pratically now you can type a most number of these commands in same level section.
+
+* Now you can use eastern charset in tomb raider level. This means you can use chinese, japanese, turkish or russian characters (and many others) to show texts in game.
+
+* Added new text effects like: flying text (where the text is at begin very little and its size grows fastly), blinking text (changing the size big/little in ritmic way), or changing color (where different nuance of colors will be changed in fast way for same text).
+
+* Fixed many bugs about: Elevator, CUST_KEEP_DEAD_ENEMIES, explosion of dogs and mummies, extension of dynamic lights number (now it works with 127 lights versus the old 32 lights), little (useless) button over ng_center window, binoculars with keyboard commands for inventory, pause screen, Diary for font size, showing images, lasersight mode, flyby triggers ect. ect.
+
+* It has been addes a complete set of new skills to manage cutscenes (E Picture): now you can change heads of lara and other enemies to simulate speeching or other moods. You can use a "cutscene" camera to change quicly and easily view for different actors.
+The new demo recorder allows to you to show from title many suggestive scenes of your adventure in advance.
+
+* It has been added to "Tools3" panel the audio converter tool to convert wav files in right format for sound/samples folder, or to convert from mp3 and wav and viceversa.
+
+* In NGLE has been added a new setting to improve the speed of drawing rooms in Draw Room mode.
+
+## Mirrors
+
+Download: [Mirrors.zip](https://github.com/user-attachments/files/16734660/mirrors.zip)
+
+REMARK: see also the: [New Mirrors](https://github.com/user-attachments/files/16734661/new_mirrors.zip) demo.
+You can see the description of new mirrors scrolling down this same page.
+
+![image](https://github.com/user-attachments/assets/4a19b9db-d7c4-4d5a-8bd2-0805f333ffb8)
+
+In this demo, you can see some new kind of mirrors that you can create with TRNG:
+
+A) Horizontal Mirror.
+This mirror is very similar than old mirror you can see in coastal, but in this case you can duplicate also other moveable, and they will be moved and animated in specular way like if they were really reflected by mirror.
+In image A you can se lara while she is pushing a pushable object while in mirror room another lara push the same pushable object.
+In same picture you can see the mummy, in main room and in reflex room.
+To realize this target it's necessary set a correct Mirror script command where you type the indices of moveable (in main room) to duplicate in hidden room.
+See description of Mirror script command for more infos.
+
+B) Horizontal Reverse Mirror.
+In picture B you can see another horizontal mirror but in this case the reflection is inverted, like it happened in old tomb raider 1, when Lara met her alien clone.
+Also in this mirror type you can set moveable (the skeleton in B picture) and also them will be moved in inverse mode.
+
+C) Floor Mirror
+In picture C you can see a floor mirror.
+
+D) Ceiling Mirror.
+In picture D you can see the ceiling mirror.
+This mirror is a bit boring because with look command lara is not very able to see her on the ceiling.
+If you wish use this kind of mirror, I suggest to modify the view camera in that situation, using a fixed camera or some new trng feature to inquadrate lara from different position, to get to see in better way the real lara and reflected lara in same time.
+
+## New Mirrors
+
+Download: [New Mirrors](https://github.com/user-attachments/files/16734661/new_mirrors.zip)
+
+![image](https://github.com/user-attachments/assets/f03616d4-a7e2-42b8-ac13-65763f2ede4c)
+
+From version 1.2.2.3 the features of the mirrors have been enhanced.
+Now there are new mirrors (A Picture) other than west, floor and ceiling. You can place a mirror in any wall of the room.
+
+Now you can place one, two or more mirrors in same room. Analyse this demo to discover how place two mirrors in same room avoiding the multireflex problem (B Picture)
+
+In spite it's not in topic, in this demo there is also an example about the usage of the new OCBs for Switch1/2/3 items. The sample shows how using a Switch item to perform on and back some special triggers, like move a static item go and back using same swich with trigger and antrigger activation.
+
+## Miscellanous
+
+Download: [Mis_Sample_1.zip](https://github.com/user-attachments/files/16734701/mix_sample_1.zip)
+
+This is a playable demo, you have to pass some traps and difficulties.
+
+![image](https://github.com/user-attachments/assets/ad45a696-00d2-4ba4-bbde-28ea3a5dfbfa)
+
+In this demo there are demostration about usage of following topics:
+
+A) How to use UV scrolling texture and new pyshics triggers, to simulate a tapis roulant. In picture A, lara was moved by tapis roulant.
+How create a saving method like in tomb raidr 3, where to save the game it was necessary find a blu crystal to use when you want save the game.
+If you look carefully, in picture A you can see an hole in the wall with blue lights, well in that hole there is a blue crystal, the only way to save the game in this demo.
+Study the script.txt to discover how this method has been realized. You have to remove the common Save Memory Card object from inventory (this disable also the F5 key to save the game) and then create a global trigger to perform a saving only when lara select from inventory a given item: the blue crystal.
+
+
+B) How to use fragmented triggers to create sensory grid. In picture B you can see the final result. Lara has to avoid the yellow/red pulsing linee because otherwise she will be fired.
+You can modify this example also to enable other triggers instead to burn lara, for example to engage an alarm system, and replace the simple drawn of strips with 3d statics like red laser rays.
+
+C) How to use triggers to move items (moveables) and command script ItemGroup, to create a spiked moving ceiling.
+In picture C the ceiling move endless up and down.
+
+D) How modify in run-time the weather.
+In pictures D and following, upto K picture, you can see the changed performed in game using an Organizer script command to syncronize the times to engage different triggers to modify the weather.
+The sky starts from almost clear (D picture) then it becomes cloudy, it starts a light rain (non very visible in E and F pictures) and tunders and lights, at end starts to snow.
+Another interesting demostration in this sample, is about how create the effect of snow that, progressivly, get white the meadow that, at start was dark gree (picture D), until to reach a white meadow (picture K)
+This "whiting" effect has been get using P-Frames animated textures, where the single texture applied on floor were changed after some time interval, with other whiter textures.
+
+## Miscellanous II
+
+Download: [Miscellanous II](https://github.com/user-attachments/files/16734708/miscellanous2.zip)
+
+You have to rebuild .tr4 and .dat files before playing this demo.
+
+![image](https://github.com/user-attachments/assets/71d1f571-fdaf-4ee0-bb84-81fd284e294f)
+
+In this demo you find a demonstration of the new bridge collisions with an html tutorial showing features, tips and tricks to get best results with this new kind of collisions.
+
+Thanks to the bridge objects mixed with conditional fragmented triggers you can create hanged footbridges with new shapes.
+In picture A you can see a ring where lara is able to walk or to fall down in the middle hole.
+Increasing the depth (height) of the bridge collision (and you may do this using the new OCBs for bridges) you can use a invisible bridge to simulate a precise collision of some item, like the column of picture B.
+That column has a round collision where lara is able to walk over or around.
+
+Another skill of the bridge is that you can create slope with tilt grather than 2 where lara is able to walk without sliding. (Picture C)
+In fact, now, there are new bride objects: the BRIDGE_TILT3, BRIDGE_TILT4 and the BRIDGE_CUSTOM where you can set the tilt grade using some OCB values.
+
+Other the bridge collisions, in this demo you find also some example about the new scaling (resizing) feature. Now you can change the size of static items, using ocb values or in dynamic way with some new flipeffect triggers. In the picture D the lion changes its size in dynamic way. You can reduce or magnify any static of different times to different speed.
+
+Another new feature showed in the Miscellanous II, it's that about the sprites.
+Now you can show 2d sprite over the screen like they were little images. (Picture E)
+
+It has been added a new sprite object named CUSTOM_SPRITES where you can store many images to show on the screen in single way or combing them like a grid to get wider images.
+The sprites, respect to the show image flipeffects, have the advantage that you can show more than one image at once, and you can use also semitrasparent sprites and you can colorize them, too.
+
+## New Font
+
+Download: [NewFont.zip](https://github.com/user-attachments/files/16734714/newfont.zip)
+
+This demo has been changed respect than 2008 version, now it has been added also a sliding text example, and the movemnt of vertical scrolling text has been enhanced.
+
+This sample is important for the enclosed wad file where you can find the new FONT_GRAPHICS object.
+You can change the font using the NG Font Editor tool you find in Tools panel of NG_Center, anyway you have to copy the original FONT_GRAPHICS object in your wad before modifying it with Font Editor.
+
+![image](https://github.com/user-attachments/assets/b436dfc3-8a6a-4007-b795-a6efe02e95eb)
+
+In this short sample you can see the new different formatting available for characters (Picture A)
+You can change the size about width or height, or to use some fixed size fonts.
+
+This demo shows also two interesting flipeffect triggers to show scrolling text in vertical (Picture C) or horizontal, like a single fast-info strip (Picture B)
+In above example (A and B) the text is moving, upward for Picture C and from right to left in Picture B.
+
+Remarks:
+
+1) There is a boring bug when you use new ng font in a wad file where there is also a waterfall object. The animated texture of waterfall could be compromised and it could appear like a texture with literals (A C F ecc).
+I tried to fix this bug but it happens in wad merger, when it creates the new .swd file with textures.
+
+2) When you build the script.dat remember to copy in SCRIPT folder also the files: "Text_DisableInput.txt", "Text_FontDescription.txt" and "Tex_MultiSize.txt", because they are used as external string and they will be put in english.dat when you build the script.
