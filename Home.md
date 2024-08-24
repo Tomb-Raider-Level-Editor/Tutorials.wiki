@@ -22,6 +22,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - [Ammo Counter](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-Ammo-Counter-2.0)
 - [Lua Basics Tutorial](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-%E2%80%90-Lua-basics-tutorial)
 - [Making Subtitles with voice soundtrack channel](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Making-subtitles-with-voice-soundtrack-channel)
+- [Getting Tomb Editor & Tomb Engine to work on Linux](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Using-Tomb-Editor-and-TombEngine-with-WineHQ-(for-building-levels-on-Linux))
 - [Pro Lighting](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Pro%E2%80%90Lighting)
 - [Creating Static main menu like in TR1-3](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Creating-Static-main-menu-like-in-TR1%E2%80%903)
 - [Infinite Boulder setup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Infinite-Boulder)
