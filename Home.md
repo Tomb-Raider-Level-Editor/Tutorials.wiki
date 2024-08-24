@@ -55,6 +55,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - Coming soon
 ## Other tools
 ### Blender
+- [The Basics of Blender (2.8)](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/The-Basics-of-Blender-(2.8))
 - [Exporting objects from a TRLE Wad with texturing to Blender for conversion to OBJ](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Exporting-objects-from-a-TRLE-Wad-with-texturing-to-Blender-for-conversion-to-OBJ)
 - [Blender to Wad2: HQ object workflow (Advanced)](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Blender-to-Wad2:-HQ-object-workflow-(Advanced))
 - [Creating a Tomb Raider text logo in Blender 2.8](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Creating-a-3D-model-of-the-Tomb-Raider-Logo-in-Blender-2.8)
