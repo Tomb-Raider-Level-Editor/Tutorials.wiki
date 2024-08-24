@@ -13,6 +13,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - [Building Atmosphere](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Building-Atmosphere)
 - [Building Gameplay](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Building-Gameplay)
 - [Beta Testing](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Beta-Testing)
+- [Project Fix Lara](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Project-Fix-Lara)
 ## TRNG
 - [Script reference manual](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Script-reference-manual)
 - [Feature demo files](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Feature-demo-files)
