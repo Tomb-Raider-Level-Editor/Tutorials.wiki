@@ -3,7 +3,7 @@ This short tutorial outlines the workflow how to import a model from a TRLE (Tom
 
 # Updated tutorial:
 
-## Tools needed:
+**Tools needed:**
 
 - [Blender 2.91](https://www.blender.org/download/) (or newer)
 
@@ -76,7 +76,7 @@ And that's it. ᕕ( ᐛ )ᕗ
 Note that this no longer works properly with the current version of Tomb Editor! The models will now appear semi-transparent in game and you'd have to either modify the MQO plugin to change the default import settings, or edit the .mtl file of the exported OBJ to get rid of the transparency.
 
 
-## Tools needed:
+**Tools needed:**
 - [editwad](https://www.tombraiderforums.com/showpost.php?p=7795373&postcount=7)
 - [TextureAdd](https://www.trsearch.org/tools)
 - [Metasequioa 4](http://www.metaseq.net/en/) (registered version, free lets you save models only in MQO format)
@@ -86,7 +86,7 @@ or
 - [Blender 2.79b](https://www.blender.org/)
 - MQO plugin for Blender: [https://onedrive.live.com/?id=CE4C74...4C74EDA2A73245](https://onedrive.live.com/?id=CE4C74EDA2A73245%21276&cid=CE4C74EDA2A73245) - you need the last one: mqo_script_268 ([youtube tutorial](https://www.youtube.com/watch?v=0v9JOEaVJu4&t=0m38s) how to install Addons in Blender)
 
-
+**Steps:**
 - make a new wad with only the model you want to convert to OBJ
 - open the wad in editwad and export the model to MQO (see the documentation that comes with the programm for a step-by-step guide)
 - open the wad in TextureAdd, select in the menu bar Edit > Texture Pieces > Export All (you need all the textures as individual images, not as texture - - page) and save them to the same folder where you saved the MQO file
