@@ -9,6 +9,8 @@ Below you will find many tutorials that have been sourced from various websites.
 - [Starter guide](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Starter-guide): Different TRLE tools and engines offer different capabilities, so it is up to you to choose what you want to work with. You will find a list of engines and editors to help you choose what you're looking for.
 - [Introductory tutorials](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Introductory-tutorials): These tutorials cover the usage of different editors to build a level.
 ## TRLE
+- [Building Atmosphere](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Building-Atmosphere)
+- [Building Gameplay](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Building-Gameplay)
 - [Beta Testing](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Beta-Testing)
 ## TRNG
 - [Script reference manual](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Script-reference-manual)
