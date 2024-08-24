@@ -20,6 +20,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - [compiler options and how to deal with them](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/compiler-options-and-how-to-deal-with-them)
 - [Seamless Texturing](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Seamless-texturing)
 - [Sprites](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Sprites)
+- [Using TRNG plugin triggers](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Using-TRNG-plugin-triggers)
 - More Coming soon
 ## Tomb Engine
 - [Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Exploring-the-TEN-workflow)
