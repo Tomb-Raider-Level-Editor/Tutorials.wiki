@@ -18,8 +18,8 @@ Below you will find many tutorials that have been sourced from various websites.
 ## Tomb Editor
 - [Diagonal Geometry - Dos and don'ts](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Diagonal-geometry-%E2%80%90-what-you-can't-do)
 - [Room import/export](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Room-import-export)
-- [Animated textures on objects](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/animating-textures-on-objects)
-- [compiler options and how to deal with them](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/compiler-options-and-how-to-deal-with-them)
+- [Animating textures on objects](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Animating-textures-on-objects)
+- [Compiler options and how to deal with them](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Compiler-options-and-how-to-deal-with-them)
 - [Seamless Texturing](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Seamless-texturing)
 - [Sprites](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Sprites)
 - [Using TRNG plugin triggers](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Using-TRNG-plugin-triggers)
