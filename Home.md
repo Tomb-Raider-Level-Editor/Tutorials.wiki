@@ -7,7 +7,7 @@ This wiki's aim is to be the go-to resource for everything related to TRLE. It w
 Below you will find many tutorials that have been sourced from various websites. The structure is based on Titak's indexing of TR forums tutorials, so special thanks to her!
 ## Basics
 - [Starter guide](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Starter-guide): Different TRLE tools and engines offer different capabilities, so it is up to you to choose what you want to work with. You will find a list of engines and editors to help you choose what you're looking for.
-- [Editor usage](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TRLE-Tutorials): These tutorials cover the usage of different editors to build a level.
+- [Introductory tutorials](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Introductory-Tutorials): These tutorials cover the usage of different editors to build a level.
 ## TRLE
 - Coming soon
 ## TRNG
