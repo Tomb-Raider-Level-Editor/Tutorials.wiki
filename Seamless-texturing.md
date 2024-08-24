@@ -1,3 +1,5 @@
+**Written by Lwmte**
+
 You already heard something about "seamless texturing" in TE, but never fully understood what it means and how it works? This is tutorial for you! 
 
 First off, let's try to understand what's exactly a texture seam in TRLE world. There are lots of cases when there is a big texture (e.g. 256x256) which is split into many smaller pieces (let's say 64x64) and applied to adjacent faces:
