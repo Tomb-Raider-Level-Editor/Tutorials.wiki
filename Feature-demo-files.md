@@ -20,7 +20,7 @@ This file joins together a little level project with an html tutorial about crea
 
 You find the tutorial in another zip file named "Help_Animation_Command.zip", within the (above) AnimationTutorial.zip file.
 
-![image](https://github.com/user-attachments/assets/9cd28d74-86e1-4562-bdcc-bb89d4a19f6d)
+![image](https://github.com/user-attachments/assets/51ee37c6-474d-4905-85c3-3f9fd81a4cf2)
 
 A) In the tutorial there are many techinical informations about how tomb4 handles the 3d world and the animations.
 In picture A you can see the relative 3d axis used in tomb4.
@@ -556,3 +556,196 @@ Remarks:
 I tried to fix this bug but it happens in wad merger, when it creates the new .swd file with textures.
 
 2) When you build the script.dat remember to copy in SCRIPT folder also the files: "Text_DisableInput.txt", "Text_FontDescription.txt" and "Tex_MultiSize.txt", because they are used as external string and they will be put in english.dat when you build the script.
+
+## Parallel-Bars
+
+Download: [Parallel_Bars.zip](https://github.com/user-attachments/files/16734722/parallel_bars.zip)
+
+The parallel-bar is an object we saw in Tomb Raider Chronicles.
+In this sample there are two levels, one with same parallel bar of TRC with no changes, while in the second there is a customized parallel-bar with some news.
+
+![image](https://github.com/user-attachments/assets/2ef9975e-afe7-43fa-bc18-9d70bca3a3bc)
+
+A) In picture A you can see the default parallel-bar.
+The lengtht of jump affected by value set in OCB field of Parallel-bar in ngle program
+In default parallel-bar there is a unique "good" direction, where the ocb value will give a long jump, while in the opposite direction lara will perform always a very leak jump, indifferently by ocb value.
+Remark: if you wish, you can remove this default working mode, forcing the parallel bar to work in same mode for both side. You can realize this using the command:
+
+Customize= CUST_PARALLEL_BARS, PB_DOUBLE_FACE, IGNORE, IGNORE,IGNORE
+
+The flag PB_DOUBLE_FACE permits to do work the parallelbar in same way for both side.
+
+B) The customized bar can support different features in according with values set in Customize= CUST_PARALLEL_BARS script command.
+In this demo I engaged all customized features for parallel bar of second level, but you can choose only some single features, of course.
+In picture B you can see result using the:
+
+PB_SHOW_CHARGE_BAR flag
+
+and
+
+PB_SHOW_CHARGE_COUNTER flag
+
+The PB_SHOW_CHARGE_BAR flag shows that little progress bar with current jump power (the green bar), while the PB_SHOW_CHARGE_COUNTER flag shows the same jump power in the form of number of turns.
+
+Remark: if you want have progressive jump power, you'll have also to type in customize command the PB_PROGRESSIVE_CHARGE flag, to enable the method of charging power, turn after turn.
+
+C) Another used customizing is that enabled with PB_MULTIPLE_ENDINGS flag.
+The technical realization is not perfect, anyway the idea is to give to player the chance to exit from turning in different position, with different results.
+When the player let the ACTION key while lara is position showed in Picture C, lara will fall down like you see in Picture D
+
+E) While if player let ACTION key in the position showed from Picture E, lara will fall down how showed in picture F.
+In this situation she will often die.
+The multiple ending is a way to add new interactivity but the animations used are not perfectly linked with previous turning animations since I used some old standard animations.
+If you want rebuild these multiple endings with your custom animations, you can do, just you omit the PB_MULTIPLE_ENDINGS to avoid conflicts, and then follow the instructions you find in description of CUST_PARALLEL_BARS constant in Reference panel of NG_Center
+
+## Quick-Sands
+
+Download: [QuickSand.zip](https://github.com/user-attachments/files/16734733/quicksand.zip)
+
+![image](https://github.com/user-attachments/assets/357dd70d-5e3d-4972-ad30-e88e230e18d3)
+
+In this sample you have two different quick sand pools: floating/semitransparent (Picture B) and still/opaque (Picture A).
+
+About settings, the quicksand doesn't require any script settings but you can set the waving of surface in NGLE.
+You can set the quick-sand type using the white numeric box immediatly at right of special button [water/rain/snow/q-sand] below 2d panel.
+The first three values "1", "2" and "3" work like for water, with waves always bigger increasing the number, while the setting "4" for quicksand force a full still surface (no waves, like in Picture A), this could be useful to hidden the view of quicksand to player, getting a most difficultous game.
+
+In this project there is also an example to use globaltrigger script command to force a trigger (in this case I used a finish trigger) when Lara picked up a given number of items (6 canopic jars).
+
+Remark: this sample requires a tombnextgeneration.dll with version 1.1.8.4 or higher. (20 august 2008)
+
+## Savegame Panel
+
+Download: [Savegame_Panel.zip](https://github.com/user-attachments/files/16734736/savegamepanel.zip)
+
+From 1.2.0.8 version, trng is able to support a new Savegame Panel to load or save the game.
+You have to use the script command SavegamePanel to choose background image and layout to use.
+
+![image](https://github.com/user-attachments/assets/2ab04eae-e615-4572-a39f-7018c7492356)
+
+With the new savegame panel you have different advantages:
+
+1) You can have an image for each savegame selected, in this way for the player will be more easy look for a specific savegame.
+2) You can have more than 15 savegame slot, but you can choose freely the number of savegames managable in same moment. (Max 100 savegame slots)
+3) For each selected savegame the player may see informations about some internal values of that savegame: number of medipack, available weapons, secrets, distance ect.
+4) You can create your custom backbground image and choose between 7 different layouts, where for "layout" we mean the disposition of different zones: savegame list, savegame image and (optional) savegame info.
+
+In left picture you can see some of above layouts.
+If you choose a layout where the info savegame frame is missing, you can use that empty zone to draw a logo of your adventure or some other amazing look.
+
+## Stand-by Mode
+
+Download: [Standby.zip](https://github.com/user-attachments/files/16734743/stand_by.zip)
+
+This demo show some usage of StandBy script command.
+
+![image](https://github.com/user-attachments/assets/8c3153e0-04e8-4dd5-805c-c360deb2a685)
+
+The standby used in native mode, is a sort of auto-demo that starts in game when the player don't give game commands for some time.
+The main target of standby, in native mode, is to show the face of Lara. Sinche in game lara is looked always from back it is a nice news seeing finally also the beauty face of Lara.
+
+The native standby require a StandBY command with ID = 1.
+If you place other StandBy commands in same [Level] section, you'll have to type different IDs, of course. These additional standby will be never played byself, but you can enable them using the flipeffect: "Camera. Enable the <&>StandBy camera effect for (E)seconds"
+
+The reason to use a standby via flipeffect, could be to have a sort of easy flyby camera. For example if you use the TSB_PANORAMA type, and you set a large Distance field, you can show a large side of first side of your level avoiding to create a complicated flyby sequence.
+
+The Standby commands you see in the script.txt supplied in this demo, are only examples and you can change them as you wish. For example you could use a matrix or panoram effect for the native standby (id=1). Anyway in this case remember to use the FSB_DISABLE_ON_CRAMPED_SPACE flag, because, otherwise, the standby could begin when lara is covered by many walls and the result in game could be very poor.
+If you don't wish disable the standby in cramped spaces a solution could be to use a standby that doesn't require large space around to lara, to work correcly. For example a portrait type, with a short Distance (less than 1024) and the FSB_IMMEDIATE flag to avoid the first phase when the camera from back moves and turns to reach the position in front of Lara.
+
+## Statics Demo
+
+Download: [Statics.zip](https://github.com/user-attachments/files/16734745/statics.zip)
+
+This project requires TRNG version 1.1.8.7 or higher.
+
+![image](https://github.com/user-attachments/assets/e988ea3f-cce4-402f-b5ce-799d7d16f242)
+
+In this ample there are examples about following topics:
+
+A) Huge Collision. To handle static bigger than 6x6 sectors (Picture A)
+In old tomb4, a statics can't have a size bigger than 6x6 sectors. If you tried to create statics bigger than 6x6 the collision didn't work fine, and lara was able to "enter" in some side of these huge statics.
+
+B) Ocb to set a transparency level for each static. You can choose between Ice transparency or Glass transparency (see picture B)
+
+
+C) Flipeffect trigger to add pulse color effect to statics. See picture C, the static column changes endless its color tone.
+
+
+D) Explosions of static. Setting correct ocb you can transform each static in a bomb that will explode when lara touches it.
+In picture D you can see what happen if lara touches a static (a vase)
+
+E) Moving statics. Now you can move statics within same room.
+In picture E you can see a little red missile (it is moving very fastly) hit lara killing her whereby an explosion (picture F).
+
+In this demo there is also an example of Hard Shatter, i.e. a static with a correct ocb could become very hard to be destroyed.
+The hard shatters can be destroyed only using explosive weapons, but the common weapons (pistols, revolver, common crossbow ammos) cann't shatter it.
+
+Remark: Also vheicles, rollingballs and sphinx are able to destroy an hard shatter.
+
+In this demo there are examples also about other ocb to set in statics to get them able to poison, burn or damage lara at touching.
+
+This is an abstract of description of Static OCB you can find in Reference panel of NG_Center:
+
+From TRNG version 1.1.8.7 you can set in each static object some OCB codes to set following features:
+
+4 = Disable collision. Lara could pass across the static
+
+8 = Set Glass Transparence. The static will have a glass transparency effect
+
+16 = Set Ice Transparence. The static will have a light transparence, like the ice
+
+32 = Damage Lara on physical contact. The static injures lara if she touches it. The damage removes 10 hp to lara (full vitality= 1000) anyway you can change this value using CUST_SET_STATIC_DAMAGE in Customize script command.
+
+64 = Burns Lara on physical contact. Lara will be burned anyway she will have yet some time to search water to save her.
+
+128 = Explode killing Lara on physical contact. With this ocb you can transform this static in a sort of mine.
+
+256 = Poison lara on physical contact. Lara will be poisoned when she touches the static. You can change the poison intensity using CUST_SET_STATIC_DAMAGE in Customize script command.
+
+512 = Huge Collision. Inform the trng engine that current static has a collision box larger than 6 x 6 sector.
+
+1024 = Hard Shatter. In old tomb4 the shatter objects went destroyed by every weapon other by Skeleton and Templar. If you add 1024 to ocb of some shatter object you can increase its hardness and the static will be destroyed only by explosive ammo (not flash grenade)
+, sphinks, jeep, sidecar and Rollingball (if it has correct OCB).
+
+2048 = Heavy Trigger on contact. When Lara touches a static with OCB 2048 the heavy trigger placed under the static will be activated.
+
+Remarks:
+*You can add above values but you cann't add the two different type of transparence.
+For example if you want the static was like glass and with no collision you can type in OCB window the value (8 + 4 =) 12
+Other example:
+To transform a static in a bomb was able to explode lara and burn her: 64+128 = 192
+
+*You can change in game time these attributes using the "Static. ..." flipeffects.
+
+## TRNG Variables
+
+Download: [TRNG_Variables.zip](https://github.com/user-attachments/files/16734747/trng_variables.zip) (Updated the tutorial with the description of the Inventory Critical Memory Zone)
+
+In this demo you can find also a tutorial about the new TRNG Variables and the Critical Memory Zones to create new skills.
+
+![image](https://github.com/user-attachments/assets/644930ee-aa52-4e72-a4a9-46be5edd4bc3)
+
+In the project you can find some demostration about usage of variables and critical memory.
+In the picture A you can see an effect created modifying the vertical orienting (facing) of Lara.
+The most interesting skill in this demo is the super jump, get adding a jump-gain when lara perform a rush before jumping (Picture B)
+
+In the project have been described also other new features like the new Switch script command to select different triggergroup in according with the value of some variable.
+In the picture C you can see a keypad used to choose the door to open, closing the others in same time.
+
+Another new feature is the item freezing (Picture D).
+You can freeze an enemy and he becomes like a statue, then you can wake up him with another trigger adding also some special effects like "vibration" or "explosion" for the waking-up action.
+
+## Vertical Triggers
+
+Download: [Vertical_Triggers.zip](https://github.com/user-attachments/files/16734754/vertical_triggers.zip)
+
+This sample shows a possible usage of vertical triggers.
+
+![image](https://github.com/user-attachments/assets/6aa039a3-4ad7-417c-87a3-9826e341d3cf)
+
+A) The vertical triggers have been set to create a non linear climbale wall. In picture A you can see the final result: lara will be able climb only where you see scales textures
+
+B) If she tries to climb over squared frames she will fall down.
+The trick to realize this target is to disable the ACTION key (necessary to keep lara in climb status) when the height of lara from floor enters in some setting of vertical trigger placed in the sectors closed to climb wall.
+
+Remark: you have to build this project using standard files of Catacombs (wad and tga).
