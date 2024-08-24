@@ -1,3 +1,5 @@
+**Written by not again!**
+
 This short tutorial outlines the workflow how to import a model from a TRLE (Tomb Raider Level Editor) Wad with textures to Blender for the purpose of converting it to OBJ file format so it can be loaded into Tomb Editor as imported geometry.
 
 
