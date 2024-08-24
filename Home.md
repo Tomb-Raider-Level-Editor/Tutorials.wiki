@@ -55,5 +55,5 @@ Below you will find many tutorials that have been sourced from various websites.
 - Coming soon
 ## Other tools
 ### Blender
-- [Blender to Wad2 Workflow HQ objects (Advanced)](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Blender-to-Wad2:-HQ-object-workflow-(Advanced))
+- [Blender to Wad2: HQ object workflow (Advanced)](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Blender-to-Wad2:-HQ-object-workflow-(Advanced))
 - [Creating a Tomb Raider text logo in Blender 2.8](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Creating-a-3D-model-of-the-Tomb-Raider-Logo-in-Blender-2.8)
