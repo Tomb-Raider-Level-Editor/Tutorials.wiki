@@ -34,6 +34,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - [TEN new pushable system](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-New-Pushable-System)
 - [Shadowy's Micro scripts for use in TEN](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Shadowy's-Micro-Scripts)
 - [Changing string and coordinate of a pickup](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-change-name-and-coordinate-of-Pickup-Inventory)
+- More tutorials coming soon.
 ## Dxtre3D
 - Coming soon
 ## Other tools
