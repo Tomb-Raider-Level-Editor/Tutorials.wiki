@@ -1,6 +1,6 @@
 Since the old engines are still very popular and perhaps even attract new builders to try them out, here are some beginner-guides, how to set up TR1-TR3-levels in Tomb Editor.
 
-## Tomb Raider 1 (Tomb1Main)
+## Tomb Raider 1 (TR1X)
 
 Open your TombIDE
 
