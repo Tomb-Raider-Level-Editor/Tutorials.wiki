@@ -14,6 +14,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - [Script reference manual](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Script-reference-manual)
 - [Feature demo files](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Feature-demo-files)
 - [TRNG - Parameters, moving a static](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TRNG-Scripting-%E2%80%90-Parameters-(move-a-Static))
+- [TRNG - Organizers](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TRNG-%E2%80%90-Organizer)
 ## Tomb Editor
 - [Diagonal Geometry - Dos and don'ts](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Diagonal-geometry-%E2%80%90-what-you-can't-do)
 - [Room import/export](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Room-import-export)
