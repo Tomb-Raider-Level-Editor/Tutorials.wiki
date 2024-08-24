@@ -2,7 +2,7 @@
 
 If you, like me, are a Linux user and you'd like to build using Tomb Editor, now you can to that without resorting to VMs or dual booting!
 
-**Installing Wine**
+## **Installing Wine**
 
 First, you need to install wine (an open source "compatibility layer" that converts calls to the Windows API to linux kernel calls on the fly, allowing windows programs to run on linux with bare-metal performance) on your distribution. If you need help, have a look at the project's website:
 
@@ -16,7 +16,7 @@ This will init all DLLs for first use, and shortly after you should be greeted w
 
 When winecfg window pops up, we know everything is up and running.
 
-**Installing TombEditor suite under wine**
+## **Installing TombEditor suite under wine**
 
 Then you can download TombEditor, just like you 'd do in windows. Download the installer (I'm using 1.7.1 x64 for the test), and run it.
 
@@ -30,7 +30,7 @@ You need .NET 6.0 installed. Do you want to download it now?"
 
 question, this time answer **No** 
 
-**Getting Tomb Editor to actually work**
+## **Getting Tomb Editor to actually work**
 
 At this point, you'll have the Tomb Editor related entries aviable on the apps menu.
 
@@ -64,7 +64,7 @@ All the rest of the options windows and everything else I tested worked.
 
 ![TombEditorWine6](https://github.com/user-attachments/assets/b4ab37fc-d78e-4fc7-9020-cb3b5fb13f2b)
 
-**Fix d3dcompiler to get TombEngine up and running**
+## **Fix d3dcompiler to get TombEngine up and running**
 
 At this point if you build the level it works, but if you try to play TombEngine will crash immediately after launch. This is due to the notoriously bad d3dcompiler_47.dll shipped with wine. 
 
