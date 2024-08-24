@@ -1,3 +1,5 @@
+**Written by Lwmte**
+
 Unlike classic editor, Tomb Editor now offers several different so called **compiler options**, which affect how exactly your final level file is baked. Since number of these options was constantly growing, and also we now can compile TR1, TR2 and TR3 levels, I think there's need to elaborate on all of them.
 
 Most of the compiler options can be found in **Level Settings** dialog in **Misc** section.
