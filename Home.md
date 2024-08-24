@@ -15,7 +15,8 @@ Below you will find many tutorials that have been sourced from various websites.
 - [Feature demo files](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Feature-demo-files)
 ## Tomb Editor
 - [Diagonal Geometry - Dos and don'ts](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Diagonal-geometry-%E2%80%90-what-you-can't-do)
-- Coming soon
+- [Room import/export](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Room-import-export)
+- More Coming soon
 ## Tomb Engine
 - [Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Exploring-the-TEN-workflow)
 - [How to start building a project and a new level](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-How-to-start-building-a-new-project,-a-new-level)
