@@ -18,6 +18,7 @@ Below you will find many tutorials that have been sourced from various websites.
 ## Tomb Engine
 - [Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Exploring-the-TEN-workflow)
 - [How to start building a project and a new level](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-How-to-start-building-a-new-project,-a-new-level)
+- [Creating a WAD2 file for TEN](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN:-Creating-your-own-wad2-file)
 - [Node Editor Tutorial](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-%E2%80%90-Node-editor-Tutorial)
 - [Ammo Counter](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-Ammo-Counter-2.0)
 - [Lua Basics Tutorial](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/TEN-%E2%80%90-Lua-basics-tutorial)
