@@ -94,4 +94,5 @@ or
 - Now you don't need to do anything else besides exporting as OBJ, which you do by selecting File > Export > Wavefront (.obj).
 
 Now you can import your model into Tomb Editor with following settings: change scale from 1.0000 to 100.0000 and untick invert z -axis:
+
 ![image](https://github.com/user-attachments/assets/02ab1d36-45fb-4e88-a520-78dc04f471d7)
