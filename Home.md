@@ -46,4 +46,5 @@ Below you will find many tutorials that have been sourced from various websites.
 ## Dxtre3D
 - Coming soon
 ## Other tools
+- [Blender to Wad2 Workflow HQ objects (Advanced)](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Blender-to-Wad2:-HQ-object-workflow-(Advanced))
 - Coming soon
