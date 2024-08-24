@@ -27,4 +27,4 @@ Small FAQ:
 **Q:** How can I turn this feature off?
 **A:** Go to Level Settings -> Misc and untick "Map animated textures" checkbox.
 
-BONUS: This feature also allows you to make nifty trick to apply bumpmapped textures to objects, statics and imported geometry. Make a dummy animated sequence in TE with single bumpmapped tile which you want to appear on your objects. Duplicate the same tile, so your dummy animation consists of 2 same frames, otherwise animation sequence will be filtered out by TE. Now apply bumpmapped tile in the same way as described above. TE should recognize the tile and apply bumpmapping to it too.
+**BONUS:** This feature also allows you to make nifty trick to apply bumpmapped textures to objects, statics and imported geometry. Make a dummy animated sequence in TE with single bumpmapped tile which you want to appear on your objects. Duplicate the same tile, so your dummy animation consists of 2 same frames, otherwise animation sequence will be filtered out by TE. Now apply bumpmapped tile in the same way as described above. TE should recognize the tile and apply bumpmapping to it too.
