@@ -144,3 +144,194 @@ With above panels you can create easily diagonal collisions and other detailed s
 For example in the cabin I used the invisible panels only to round the collision of the balcon, while the other collision have been created using the "collision" flipeffect triggers.
 
 In this zip file you fin also an html tutorial about the new collision feature.
+
+## Diary and Images
+
+Download: [Diary_Images.zip](https://github.com/user-attachments/files/16734529/diary_images.zip)
+
+![image](https://github.com/user-attachments/assets/a4a53797-c420-4e57-8f70-4053867e5061)
+
+This sample shows how using Diary object (Picture A and B) and how showing images in game (Picture C and D).
+
+With Lara's diary you can show texts and images formatted in different ways.
+You can also add new pages using some flipeffect triggers, to keep the diary updated with the progress of the adventure.
+
+To enable and customize diary you have to use the new script command named Diary=.
+You can choose windows fonts to use, colors and layout about position of text frames and image frame.
+
+About images, there are two different kinds of image: the pop-up images (picture C), where the image covers only a little side of screen while the game goes on, and the overlapped images (picture D).
+The overlapped images usually will cover whole screen and (always) the game will be frozen until the image remain on the screen.
+
+In this sample it's important read the "read_me.txt" file because there are some news about installation of .bmp images.
+The .bmp images used by trng have to be copied in PIX subfolder of TRLE folder and they must be in bitmap RGB format with names like "image1.bmp", "image5.bmp" ect.
+
+Remark: some images in this sample are in jpg format to reduce the size of zip file. You can translate them in correct bmp format simply extracting the converter.exe utility in same PIX folder of images and the launch this converter.exe utilty.
+Also in your level you are free to add this utilty to develope images in jpg format but giving an easy way to final players to reconvert them in bmp format.
+
+If you have TRLM 2009 you can play this demo simply adding this zip file in trlm with Add New Level command in usual way.
+
+Don't consider the "install_level.txt" file you find in the zip file. It used only from Tr Level Manager 2009 to install correctly this level.
+
+## Drones Plugin
+
+Download: [SetupFiles.zip](https://github.com/user-attachments/files/16734536/plugin.setupsFiles.zip)
+To import in Plugin panel of NG_Center, to use drones features in your levels.
+
+Download: [Drone_Demo_ngle_project.zip](https://github.com/user-attachments/files/16734537/Drone_Demo_ngle_project.zip)
+Source files (.wad, .prj, .tga, script.txt) to build drone demo level.
+
+Download: [Installer of Demo Level](https://mega.nz/file/zsJGUBSa#HYAGQ186bWPj0xIwWv6VVBEepckzfDB2NLPzgHoagW0) 
+To play immediately the demo. The setup will create a little trle folder with all needed files
+
+Read now: [Drone Help + Tutorial for Demo Level](https://github.com/user-attachments/files/16734550/Drones.pdf)
+It describes how drone works, its features and there is a description also about the building of puzzles of demo level.
+(Note this help is also present in SetupFiles.zip and it will be available in Plugin panel of NG_Center program.)
+
+![image](https://github.com/user-attachments/assets/e258c3e3-8311-4870-90ed-dede915596a8)
+
+With a drone lara could explore some part of a level but the drone is also able to interact with many items.
+It could pick-up keys or other little item (if you enable the magnet).
+
+With some coding via script, the drone could engage triggers and switches, kill enemies and many other stuff.
+
+There are three different views, (se left picures)
+
+A view to see what drone is looking at (VIEW_CAM_DRONE), usually called FULL FPV (FPV = First Person View)
+
+A view where you see also the drone and what it is looking at (VIEW_CAM_CHASE_DRONE)
+
+A view where it is Lara to look at drone (VIEW_CAM_LARA)
+This view should be engaged only in take off phase, when the drone is very close to Lara, of course.
+
+In any moment it's possible swap between above three view modes with space bar (draw weapon) command.
+
+Some features of this Drone
+- The drone is foldable and Lara could pickup up it and brings with herself, in her bodybag.
+- The drone use little batteries that, technically they are pickup items, so Lara could (and she should) pickup up and collect them, to have many flights.
+- The drone is able to float over water and, for this reason, it could be picked also while it's floating on water surface.
+
+## Elevators and Detectors
+
+Download: [Elevator_Detectors.zip](https://github.com/user-attachments/files/16734554/elevator_detectors.zip)
+
+![image](https://github.com/user-attachments/assets/205ab2cf-8fe7-4287-8be9-5d60541e3bb8)
+
+This demo contains four projects to illustrate the usage of:
+
+A) Stop and Go Elevator.
+This elevator has no keypad, it runs endless up and down, stopping for some second for each floor, opening and closing the door byself.
+
+B) KeyPad Elevator.
+This elevator is more traditional. Lara enters and choose with keypad the wished floor, the door will be closed and the elevator will move to reach the wished floor.
+
+C) Pointer Detector.
+The detector is a fully new object for all tomb raider saga.
+This work like an avanced radar to discover the position (north/south/east/west), height (up/down respect to lara) and distance in meter of some target.
+In script you can set the target and working mode.
+The pointer detector allows to monitor only a single target for time, but when first target has been picked up or killed, the detector can start to monitor another object of the list you typed in script.txt file.
+
+D) Radar Detector
+The main difference of Radar Detector respect that Pointer Detector, is that, with Radar detector you can monitor many targets in same time, if they enter in the range of distance you set in script.txt file
+
+Remarks about Detectors:
+
+1) The detector object is always in slot Quest1, usually used by Amulet of Horus.
+
+2) If you want move Radar detector in your wad remember to copy also the MISC_SPRITES slot, because it contains some little sprites used to show the found items on the detector (those little blinking lights)
+
+Read description of Detector script command for more infos.
+
+Remarks about Elevators:
+
+1) The "Stop and go" elevator, has invisble collision panels placed around it to avoid that lara may falls out.
+
+There are two kind of invisible panels: the Animating1 and Animating1_Mip.
+
+The difference is their size, the first has size 1x2 sector (2 is the height in vertical), while the other has a size of 1x1 sextor.
+
+
+2) The "Keypad Elevator" has no moving door, while the "Stop and go" elevator has a fake (simulated) door using the animating2.
+
+Read description of Elevator script command for more infos.
+
+## Fish and Pirahnas
+
+Download: [Fish_and_Pirahnas.zip](https://github.com/user-attachments/files/16734563/fish_and_pirahnas.zip)
+
+The fish object is an emitter, like the locust emitter or little beetles emitters.
+You place it in the project, set via OCB the number of fish you wish and then trigger it in game to emit the wished number and type of fish.
+
+Plase, note this fish emitter is not really the same you saw in tomb raider 3 but it is a new object created by me (paolone) to reproduce behaviors alike that in tomb raider 3.
+There are some difference between the trng fish and tr3 fish: with trng fish you can choose between four different kind of fish: pirahnas, clown fish, butterfly fish and angel fish.
+You can set if the fish will work within a shoal or like single individuals.
+You can choose also other behavior of fish: if they will be able to jump (temporary) out of the water, it they will attack lara or less ect.
+Study the OCB for FISH_EMITTER object in the Reference panel of NG_Center program, in the "OCB List" section to know all available OCB values for fish.
+
+![image](https://github.com/user-attachments/assets/c1f92244-a1ac-4235-b2cc-682f313a046c)
+
+In this project you can find three demonstration about usage of fish: the first sample is for tropical unoffensive fish: butterfly, angel and clown fish will swim close to lara without injuring her.
+
+The second sample show the pirahnas and they will injre lara, of course.
+The pirahnas have beet set to work in a shoal.
+The third example show some tropical fish in an aquarium. In this case you see also a way to build a litle water room (the aquarium) rounded by other dry rooms.
+For aquarium fish I used the ocb value SLOW to get the fish compatible with a so reduced water space.
+
+Try to find and walk on azure texture to enable the three different samples in this demo level.
+
+Remark: in this demo you can find an example also about usage of graphical ammo counter, the swapping of horizont item and about the new still collisions.
+
+## FMVs: Video Cutscenes
+
+Download: [video_fmv_cutscenes.zip](https://github.com/user-attachments/files/16734573/video_fmv_cutscenes.zip)
+
+Remark: follow the installation infos in Read_me.txt file you find in above zip file.
+
+This demo has a big size (22 Mb) because it contains three FMV videos of about 1 minute for each.
+
+Since the common usage of FMVs in game is easy, I tried to use this sample project to explain some little tricks to reach common targets about fmv management.
+
+1) Starting a video at begin of Level
+
+Remark: see Room0 for this example.
+
+If you want have a video introducing the begin of a level, i.e. a video starting before of the level, you can see the example of first fmv. This fmv will be played before the level was visible.
+
+2) Perform a change in game when a fmv has been completed
+
+Remark: see Room0 for this example.
+
+In most cases we use a video to illustrate some important facts happened in game, for this reason at end of the fmv we should set some change in game to give a sense to our fmv.
+
+3) Play a video at end of current level and first of loading another level.
+
+When you mean have a final fmv for your level and having the loading of next level immediatly at end of the fmv, you can follow the example in room 54.
+
+## Fog Distance tutorial
+
+Download: [Fog_Distance_Tutorial.zip](https://github.com/user-attachments/files/16734581/fog_distance_tutorial.zip)
+
+From version 1.2.1.0 some bugs about fog distances have been fixed.
+In this tutorial you can find many example and suggestions about correct settings for distance fog.
+
+![image](https://github.com/user-attachments/assets/5d9a1464-caaa-4d9c-9812-4c3e91cbd0a7)
+
+In the html file there are images with different settings (See pictures A and B).
+There is an introduction also about new flipeffect triggers to create dynamic fog effects to simulate desert storm.
+
+You can find also the info about how fixing the bug about excessive saturation of transparent texture with fog color (see picture C)
+Using the new fixing you can remove that bug and so you can use freely the fog distance also in ambients with water (see picture D).
+
+## Harpoon and Frog-Man
+
+Download: [Harpoon.zip](https://github.com/user-attachments/files/16734616/harpoon.zip)
+UPDATE! Download New [Frogman](https://github.com/user-attachments/files/16734620/frogman_new.zip) (with new fixed collision boxes)
+
+![image](https://github.com/user-attachments/assets/23ecfd56-febd-4298-a032-a813cff33165)
+
+From version 1.2.1.8 it's available the Harpoon gun of Tomb Raider 3 for Lara (picture A).
+You can set the ammo number and type for harpoon with the Customize=CUST_HARPOON script command.
+See also the script.txt of current demo.
+
+In this demo there is also another news of 1.2.1.8 dll: the Frog-man enemy (picture B).
+
+From 1.2.1.8 version you can also enable the beams of the Jeep (Picture C) or disable the beam of the sidecar. In both cases you can set these changes typing the OCB 1 in the jeep or the sidecar, while letting "0" as ocb these vehicles will work in common way.
