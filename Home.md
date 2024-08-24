@@ -18,6 +18,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - [Room import/export](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Room-import-export)
 - [Animated textures on objects](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/animating-textures-on-objects)
 - [compiler options and how to deal with them](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/compiler-options-and-how-to-deal-with-them)
+- [Seamless Texturing](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Seamless-texturing)
 - More Coming soon
 ## Tomb Engine
 - [Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Resources/wiki/Exploring-the-TEN-workflow)
