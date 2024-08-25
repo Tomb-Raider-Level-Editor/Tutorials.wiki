@@ -51,12 +51,38 @@ This is the part of the UI which controls the transition blending and what textu
 
 # Tutorials
 ## Installing
-1. Download Blender:
-https://www.blender.org/download/
+1. Download Blender: https://www.blender.org/download/
 
-2. Download necessary Blender file:
-https://1drv.ms/u/s!AocaykawwDwgkSW-gjZt-LYYh5G6
+2. Download necessary Blender file: [Blender transition texture creator.zip](https://github.com/user-attachments/files/16738400/Blender.transition.texture.creator.zip)
 
 3. Unzip the package from the link above to destination of your choice. Double-click to open the Blender file from the unzipped folder. That's it!
 
 4. Continue to next tutorial.
+
+## Creating your first transitions
+
+First part of the tutorial series. This tutorial goes over the whole basic process using the transition texture creation inside Blender. In order to complete this tutorial you need to have your own diffuse and heightmap texture or you can try out with the ones that are supplied with the package also don't forget to download Blender!
+
+[Transition texture creation tutorial part 1](https://www.youtube.com/watch?v=Uyk6tfKXFLU)
+
+## Creating 2x2 tiled textures and making new materials transition materials
+This is the second tutorial in the series. This tutorial goes over how you can make transition between two different tiling settings and how you're able to create new materials.
+
+[Transition texture creation tutorial part 2](https://www.youtube.com/watch?v=TcxUJSYkIFE)
+
+## Basics of heightmap creation
+
+![image](https://github.com/user-attachments/assets/fda5a44f-b67e-482d-8bb0-b47a14a8c80e)
+
+Most simple way is to just blur and desaturate texture. That works in some cases very well. The method varies depending what kind of texture you have. It is also possible to paint one by hand. Basically only imagination is the limit here. Check the example PSD files if you're a photoshop user.
+
+## Downloads
+
+- Blender: 
+https://www.blender.org/download/
+
+- Blender file & test textures: 
+[Blender transition texture creator.zip](https://github.com/user-attachments/files/16738400/Blender.transition.texture.creator.zip)
+
+Heightmap creation. Example .PSD files: 
+https://1drv.ms/u/s!AocaykawwDwgkSQMtE1UyMW_wSX8
