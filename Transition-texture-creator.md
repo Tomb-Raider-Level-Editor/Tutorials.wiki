@@ -84,5 +84,5 @@ https://www.blender.org/download/
 - Blender file & test textures: 
 [Blender transition texture creator.zip](https://github.com/user-attachments/files/16738400/Blender.transition.texture.creator.zip)
 
-Heightmap creation. Example .PSD files: 
+- Heightmap creation. Example .PSD files: 
 https://1drv.ms/u/s!AocaykawwDwgkSQMtE1UyMW_wSX8
