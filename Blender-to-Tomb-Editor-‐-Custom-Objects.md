@@ -76,3 +76,177 @@ See the screenshot below where you can access all of the above mesh tools:
 Magic UV - expands Blender's UV-mapping tool set.
 
 # Importing Wad objects into Blender
+A Wad file is the file that contains all the items and character models that you can place in your level. It also contains the sprites for emitters. It can also contain the font for your level (NGLE only!)
+
+You can find all original WADs from TR1 - TR5 for download in the [Trle/trng resources](https://www.tombraiderforums.com/showpost.php?p=7795359&postcount=5) thread. You should use those if you are building a level using any of the original Tomb Raider engines, or NGLE.
+
+If you are going to build a level using TEN (Tomb Engine), you should use the WADs that you can find on the [TEN website](https://tombengine.com/docs/resource-downloads/).
+
+## WadTool
+WadTool comes packaged with Tomb Editor. It can open the original classic .wad files and converts them to the new .wad2 file format when saving.
+If you want to import a wad object from a .wad2 into Blender, you can export the model directly from WadTool:
+
+### Exporting Moveables
+
+In the list on the left select the slot containing the model you want to export and click Edit Skeleton. In the Skeleton Editor, which just popped up, select Export mesh.
+
+![image](https://github.com/user-attachments/assets/15413a9b-5e11-44e0-b838-d169b2b122a8)
+
+### Exporting Statics
+
+Navigate to the slot containing the static you want to export and click Edit Static Model. In the Static Editor select Export.
+
+![image](https://github.com/user-attachments/assets/270e0612-4a03-4dca-ac47-074c9a573249)
+
+### Export Scale
+
+WadTool offers two scale options when exporting models:
+
+Normal scale, which is 1:1024 in this case and Keep original TR scale
+
+You can adjust the export scale manually too, of course. The number you enter in the scale field represents the number of times you want the model smaller than original scale. Entering 10 means the model will be ten times smaller (scale 1:10), and so on. You can't export models to be bigger than original size.
+
+So if you prefer to use scale 1:10 instead of original size, enter 10 in the scale field.
+
+For anything that needs to be measured in Level Editor grid squares (sectors) and clicks, choose Normal Scale (1:1024) or enter 512 in the scale field. Personally I find the latter (scale 1:512) better to work with, but it's probably best to try out both and see which you prefer.
+
+Tick Invert Faces, so you don't have to flip the normals in Blender. You can leave everything else at its default.
+
+### Importing the model into Blender
+In Blender go to File > Import > Wavefront (.obj)
+
+![image](https://github.com/user-attachments/assets/139d1933-faf4-4db0-94af-4295abfe274a)
+
+Import the models using the default settings.
+
+If you did not tick Invert Faces while exporting from WadTool, you have to flip normals now:
+
+The model will appear highlighted after import, but it's not actively selected yet. Select it, hit TAB to go into Edit Mode and then press ALT and N together to bring up the Normals context menu. Select Flip.
+
+![image](https://github.com/user-attachments/assets/9e766410-b36e-48dc-b50d-178a3fc6d0d0)
+
+## WadBlender Add-on
+
+If you want to import an object from a classic .wad, the most convenient option is the WadBlender Addon. This is for classic .wad files only and not compatible with the new .wad2 format!
+
+After downloading and installing the addon you will find the option to import a wad under File > Import> TRLE WAD file. There's also a new tab added to the Sidebar (hit N to toggle the panel open, if it's closed), but we'll ignore that for now.
+
+![image](https://github.com/user-attachments/assets/6f4553c3-968d-4eca-b383-0540d4bf47e9)
+
+The import menu of the addon offers a few choices - let's have a closer look at the most relevant settings:
+
+![image](https://github.com/user-attachments/assets/161e349c-1a6b-4c15-97a1-5d295d597e21)
+
+In the topmost dropdown you can choose whether to import:
+- Everything
+- The rigged Lara object with (or without) all animations
+- An unrigged Lara model for outfit creation (Lara's Outfit)
+- All moveables or
+- All statics
+
+Rigged means that the model has an armature for animation purposes.
+
+Discard Placeholders means that nullmeshes (the tiny pyramid-like models that represent the various emitters) will be omitted and not imported.
+
+Under Materials you can decide whether you would like to have the textures as texture pages like in Strpix, import the entire atlas as one single image, or give every object its own texture page with only the texture tiles that are used by it.
+
+You can leave this at default settings, if you are unsure which to pick!
+
+Import Animations - this will import moveables with all animations if they have any.
+
+In the scale field enter 1 for original scale, or 10 for 1:10 scale. By default it is set to 512 which, as you can guess, imports models in 1:512 scale.
+
+The Batch Export offers the option to export wad objects to either FBX or OBJ. It will export the models quietly in the background to the selected file format while loading the WAD into Blender.
+
+Exporting to FBX is very useful if you would like to use any of the movables with animations, like Lara herself, in a different game engine, like Unity or the Unreal Engine.
+
+The addon was actually written for exactly that purpose: To quote the opening post from the addon development thread:
+
+**Originally Posted by Bergus**
+> this is a Blender addon that I'm using to export Lara animations in FBX format so that I can import them into Unity. It may be useful also for other stuff, so I'm sharing the code.
+
+Basically the other features, that are only useful to level builders, were added because Bergus is awesome like that.
+
+Batch exporting to OBJ could be useful if you would like to use a lot of models from a wad as imported geometry for instance. It would save you the work of having to export them one by one.
+
+The Flip Normals option does what it says and flips the normals for you.
+
+Importing an entire Wad can take a few moments!
+
+The next part will be about best modeling practices to make custom objects that are fit to be used for level building. It will probably take another week or two until it's finished.
+
+In the meantime I'd like to recommend this fantastic beginner tutorial: Learn Low Poly Modeling in Blender 2.9 / 2.8.
+
+- [Learn Low Poly Modeling in Blender 2.9 / 2.8](https://www.youtube.com/watch?v=1jHUY3qoBu8)
+
+It covers a lot of the most important tools and techniques, and there's timestamps for each tool in the video description.
+
+An important note in case you actually want to model along with the tutorial: the technique of colorizing the low poly models shown at the beginning is not suited for the TR engine!
+
+You can substitute it with following technique: while in Edit Mode select all faces you want to have the same color, hit U on your keyboard to bring up the UV context menu and select Reset. Scale the resulting UV map until it fits into one such square. You can use this palette, if you don't want to bother with creating your own.
+
+![image](https://github.com/user-attachments/assets/3d52260b-03be-42f9-84ce-e06c0ef49f23)
+
+It's a combination of a few of the lovely palettes from lospec, which is mentioned in the video.
+
+# Advanced TRNG Documentation
+## Choosing the right scale
+One quirk of the original TR engines and TRNG is that they use only integer values for vertex coordinates; decimal places get rounded up or down, which means vertices that don't have "clean" coordinates can shift position noticeably.
+
+The result is distorted meshes, and if you've spent quite a bit of time trying to make your model look tidy with good topology, then you probably don't want the TR engine to undo those efforts.
+
+Blender's Snap to Grid function is your friend when it comes to preventing your vertices from getting shoved around by the TR engine, but we'll come back to that in more detail in the chapter on modeling.
+
+Suitable scale options come in two categories:
+- good for preventing wandering vertices
+- the Blender grid matches Level Editor grid
+
+There is no scale option that does both, so depending on what you are working on the scale you choose can make quite a difference.
+
+Disclaimer: I want to stress that wandering vertices are mainly an aesthetical problem! They will not cause anything to malfunction. Usually the damage lies in warping your mesh and causing ugly shadows.
+
+The boring wall of text ahead is relevant if you care about perfecting your work!
+
+Overall there's four suitable scale options:
+- for clean vertex coordinates:
+  - 1:1 - a level editor cube (1 grid square, 4 clicks) is 1024 x 1024 x 1024 meters in Blender; one click is 256 m high.
+  - 1:10 - a level editor cube is 102.4 x 102.4 x 102.4 meters, and one click is 25.6 meters.
+- for matching grid lines:
+  - 1:512 - a TRLE cube is 2 x 2 x 2 meters, and one click is 0.5 m. The Blender start cube is the same size as a LE cube in this scale!
+  - 1:1024 - a TRLE cube is 1 x 1 x 1 meters, and one click is 0.25 m
+
+## Pros and Cons of each scale
+### 1:1
+
+Pros: it will cause you the least hassle when importing & exporting because you can mostly use default settings for everything.
+
+Cons: The original scale is ridiculously huge for Blender. The Blender Starting cube is 2 m³, whereas a level editor cube would be 1024 m³ in Blender. You have to adjust the Clipping Distance for Blender to be able to display models of that size and disable Auto Perspective.
+
+Best used for: Lara's outfit, pick-ups, inventory items, small models in general where distortions would be noticeable.
+
+Additional info: with original scale a vertex coordinate value must not have any decimal places, whole units only; to give an example: 3.8 will get rounded up to 4 upon level compilation.
+
+### 1:10 The alternative to 1:1.
+
+Pros: the models have a reasonable size in Blender and just like with 1:1 it allows you to avoid wandering vertices.
+
+Cons: none of the involved tools and programs (Blender, WadTool, WadBlender) offer any default presets for scale 1:10, so there's going to be a few additional steps to the workflow dealing with import / export settings.
+
+Best used for: Lara's outfit, pick-ups, inventory items, small models in general where distortions would be noticeable.
+
+Additional info: with 1:10 scale a vertex coordinate value is allowed one decimal place; 2.39 will get rounded up to 2.4 upon level compilation.
+
+### 1:512
+
+Pros: models have an optimal size and with a little tweak the Blender grid matches the Level Editor grid exactly. If it wasn't for wandering vertices this would be the perfect scale.
+
+Cons: as with scale 1:10 there are no presets for that scale, you have to create your own.
+
+Best used for: architectural wad objects that need to line up with the room geometry. Basically anything that you want to measure in level editor sectors and clicks, like a door that needs to be five clicks high.
+If you are a beginner at modeling then this is the best scale to start with and you can use it for everything. You can make your inventory items or other small models wandering-vertex-proof anytime later.
+
+### 1:1024
+
+Pros and Cons: It's the best scale for editing exported room geometry due to the sheer size of the models, but there is no advantage in using it for anything else.
+
+We will get back to all of the above with practical examples in the modeling chapter of this tutorial, so don't worry if you are unsure how to put that info into practice at this stage.
