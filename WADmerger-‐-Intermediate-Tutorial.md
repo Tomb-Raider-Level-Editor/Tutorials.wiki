@@ -403,3 +403,248 @@ Bug warning: If you are viewing an object from a WAD or TR file loaded on the ri
 ## Exercise for you to try
 
 Use animation zero and generate a completely new animation in which the snake moves its head (Mesh 11) downward by 15 degrees then back up by 15 degrees and repeats these movements three times. Altogether the animation should have 30 frames. Keep a secure copy of your wad, so that it's the original for future chapters.
+
+# Chapter 3: The Mesh Tree Editor and the Structure of Animations in Tomb Raider
+
+At the beginning we are going to return to the exercise set at the end of the previous chapter. A completely new animation was to be created, in which the snake over a period of 30 Frames should move it's head down 15 degrees then back up 15 degrees repeating these movements three times. There were two ways of doing this. The first and simpler possibility is to use the animation Wizard. But we need to employ a few fundamental considerations. Altogether the snake is to move its head six times (three times downward and three times upward). We know that we need to provide the animation Wizard with the first and last frames of an animation, and Wadmerger automatically calculates all frames between them to create the final animation. Since the head is to always move the same number of degrees), in the last frame of the animation it will be in exactly the position it started in. Therefore we cannot simply enter 30 frames as the animation length, since Frames 1 and 30 of the animation are identical the result would be no animation at all. How do we get around this problem? Now, we must use the animation Wizard in several places in the animation, exactly 6 times. If the 30 Frames must be divided into 6 head movements, how can this be achieved within one animation? 30/6 = 5 i.e. each movement has five Frames.
+
+We'll now do this step by step:
+
+Select animation 0, then click Frame = > DELETE all Frames - this makes a completely empty animation available.
+
+Start the animation Wizard.
+
+The first frame is already correct, therefore click on "NEXT ". Now right click on Mesh 11 (the head), then on the Button with the round arrow. The axis window shows Z=34 and we now want to add 15 (the number of degrees we want the head to move), so change the value to 49 and click 'OK.' Now the snake lowers it's head by 15 degrees, click again on "NEXT'.
+
+Enter 5 for the animation length, and 0 as the Startframe. Click on "finish" This gives us the first part of our animation.
+
+Now the procedure is repeated starting from step 3, with the difference that we take 15 off, so that the head lifts up again by 15 degrees. Likewise the animation begins this time on Frame 5. Altogether the whole process is repeated six times, until our animation is completely finished. This was the easy way with the help of the animation wizard.
+
+The second possibility consists of creating all 30 Frames by hand with the help of a pocket calculator to calculate how many degrees the head should move in each frame downward or upward. This method is far more time-consuming, however it's very suitable for practicing. We turn now to something new.
+
+![image](https://github.com/user-attachments/assets/adf7999c-f303-4fac-8bbf-494678dcdcff)
+
+We have discussed creating our own animations, but now we need to learn the "structures" and characteristics of animations. It is very important to understand why for example a soldier in the SAS slot is not the same as another human enemy in Baddy 1 or 2 slots. For this purpose we are occupied now with the MeshTree Editor. You'll find the appropriate Button to open it in the lower right corner of the Animation Editor. After opening you should see this window:
+
+![image](https://github.com/user-attachments/assets/817acd06-1dd1-40b1-9b30-a967faba861d)
+
+If you look more closely, at how the Meshes are connected, then this "list" will remind you of a 'Family Tree". Also, in the Mesh Editor you can specify, where each mesh stands in the relationship. This is very important for the animation, because if you rotate a mesh other meshes automatically also rotate. Also the logic behind it corresponds to a family tree. Beginning with Mesh 0 all other Meshes are connected amongst themselves. It's constructed like a genuine family tree with "children" and "parents". With the snake's mesh tree, Mesh 0 represents a "parent" to Mesh 1. Mesh 1 is therefore the "child". At the same time Mesh 1 is also again the parent of Mesh 2, which is again the child of Mesh 1. Thus it continues sequentially. Mesh 12 and 13 are finally again children of Mesh 0, they possess however no children. Why is this parent child relationship important?. Fundamentally a "child" always moves along and/or rotates with it's parent. In this case it would mean that all other Meshes move with movement and/or rotation of Mesh 0, because they are all "relatives' with Mesh 0, as one can recognize by the lines. If you rotated for example Mesh 7, the Meshes 8, 9, 10 and 11 also move, these are the "children", "grandchildren", "great-grandchildren" etc from Mesh 7 . All Meshes above Mesh 7 however do not move, since they are not children of Mesh 7, but "parents", "grandparents", "great-grandparents" etc.. Mesh 12, and 13 also do not move, they are related only to Mesh 0. It looks pretty complicated, but with time you'll be able to quickly move through a Mesh Tree. Altogether it is always advisable to study the Mesh Tree of an opponent before providing a new animation in order to understand better, which Meshes are to be connected and which not. In addition it is very important for authentic animations to provide a physically correct Mesh Tree. For example: you have a human opponent (Baddy etc.) and would like to raise its thigh. Now it is very importantly that the lower leg is a child of the thigh, otherwise it will not move. Likewise the foot must be a child of the lower leg, have you tried to lift your thigh while trying to keep your foot on the ground? It's impossible. The foot lifts up just like your thigh. Now, you know, what a Mesh Tree is and how it's constructed. However, how can you change it? Now the Buttons and check boxes at the edge come into the play. With the "ADD" Button you can add a further mesh to the object. This however is only used with Strpix. Therefore we'll leave this Button for now and come back to it later. The "Replace" Button doesn't appear to function as it usually crashes the program. With the "DELETE" button you can delete a selected mesh. With the "UP" Button one can shift a mesh in the family tree upward, and with the 'DOWN' Button " downward. Here it's important to note that not only the meshes in the list shift up and down, but also in the object itself. You will need to use the MOVE Button afterwards to put it back in the correct place. With the check boxes one can specify now whether a Mesh is a "child" or a "parent". Here one can ignore the Dummy Button. It allows Lara to have the dummy meshes in the LARA slot replaced with the correct meshes from the LARA_SKIN slot. If one would like to specify a Mesh as a "child", then leave the check boxes unmarked. If the Mesh should be marked as a "parent", then "Push" must be marked. The last box, "Pop", means return to parent level. If a mesh has a set of children, grandchildren etc and one now clicks the next mesh "Pop" on, then a line to Mesh 0 will form directly to this mesh. In the object this mesh will connect with mesh 0, if no other mesh above it in the mesh tree has the designation "Push". In order to clarify, open the Scorpion mip in the snake wad in the Animation Editor and open the Mesh editor. Click now on Mesh 19 and untick the "Push" box. Meshes 21, 22 and 23 aligned themselves previously with Mesh 19. Now Mesh 19 is no longer ticked in the "Push" box, the scissors of the Scorpion now align themselves with Mesh 17 because this is the next Mesh, which has push box ticked. Close the Mesh editor and view the result. Now use the 'Move'to reposition Meshes 21 and 24 back to the body. View one of the animations now, the Scorpion does not move correctly although we have the scissors attached again to the body. What has gone wrong? Now, we attached the scissors at the body again, but they depend on the animations of Mesh 17 because this is marked with "Push" and is the next "Push" Mesh-to-Mesh 21. You see therefore, it is not at all simple to generate a good mesh tree. Therefore you should always make yourself familiar with the original opponents if you intend to build a completely new opponent. The goal of this section was to explain, how the Meshes "react" with one another so that it can be taken into consideration during animating and so avoid unpleasant surprises. In theory there should be a balanced relationship whereby the number of 'Pop' meshes should equal the number of 'Push' meshes.
+
+The other animation characteristics are not so complicated . Right beside the Frame selector you find a few fields (with the overview red borders). In addition, these are important for the building of opponents, as some have influence on the animation. So for example Speed: The number entered here determines the speed with which the object moves itself with the Animation playing. The higher the number, the faster the object moves. A good example is Lara. When normal running the speed value is 42. when sprinting it has a value of 82. The Acceleration field adds the given value to the object's speed for each frame of the animation. This is used for when objects start or stop moving (use a negative value to slow it down). Framerate value: The normal Framerate is 1. The higher the number, the more frames are calculated by the game engine between the defined frames (frames given in the animation editor). With 2 entered, the animation has 1 frame added between the defined frames, with 4 entered, the animation has 3 frames added between the defined frames, etc. You can use this to stretch the length of an animation. For example if you had a door that had an opening animation that lasted 1 second (30 frames), you could extend it to open more slowly by increasing the framerate to 4, The door would now take 4 seconds (120 frames to open). Make sure to adjust any existing animation commands and stateID changes (next section) when changing the framerate of the animation. The function of the stateID field will be discussed in the next chapter. The next animation field tells which animation the object will go to after the current animation, and the next frame field tells which frame the object will start with in that new animation.
+
+![image](https://github.com/user-attachments/assets/5a574d89-f484-4295-9ab0-38d7da1e1884)
+
+# Chapter 4: Advanced Animating - Animation Commands and StateIDs
+
+It is time to learn about the red upper toolbar buttons, as well as the stateID numerical field near the bottom.
+
+## Animation Commands
+
+Animation commands can be used to perform the given functions below, during a specific animation. Each animation can have its own animation commands. You can access them by pressing the Edit Anim Commands Button (button with many 0's and 1's) in the upper toolbar. The dropdown menu on the left gives a function to select, and the fields on the right change depending on which function you choose. The possible functions are:
+
+1. Set position - once the animation is complete, it moves the object by the specified values in the 3 fields, which are the x, y, and z axis, respectively. The values are the same as those given when you use the Move button on the object, except multiplied by 1000. This means 250 is equivalent to one click.
+
+NOTE: Just like with moving objects, the y axis is upside down in the game engine. For example, to move the object up 4 clicks you would use the set position command (0,-1000,0).
+
+IMPORTANT: Savegame files do not save occurrences of objects using set position commands except for those used by Lara, baddies, Von Croy or the guide. So for example, if you make a moving spike wall that uses this command it will reset at its original point whenever the level is reloaded.
+
+2. Grab position - LARA object only. This sets up the curve of the jump for Lara, which is initiated once the animation is complete. The two fields are the height (y axis) and distance (z axis) respectively. Once again the y axis is upside down, so normally the height is a negative value.
+
+It is difficult to determine how the height values work exactly. -100 is 6 clicks high and -110 is 7 clicks high, as these are used for Lara's current jumps. But 10 is not necessarily equivalent to a click. Using -70 still lets Lara grab ledges 4 clicks higher than her, as opposed to an expected 3 clicks of height if going by the values used above. The values might go by a mathematical function of a second degree or higher, meaning as we add clicks to Lara's height, less and less of an additional value would be needed to reach the next click. Either way, it will take some experimenting with this value to reach a desired height in terms of clicks.
+
+For distance, the value 25 is equivalent to one square of a gap that Lara can cover, if she grabs the ledge of the opposite side. 50 is used for her standing jumps which cover 2 squares, and 75 is used for her running jump which covers 3 squares.
+
+Make sure the animation using this command has the appropriate stateID, as noted under the stateID section.
+
+3. Command 3 (unknown) - This command is actually known, at least for the LARA object. The game engine seems to keep track of whether Lara's guns are drawn or not, but sometimes this status gets buggy. Using this command, after the animation is complete Lara's gun status is restored so she can draw her guns. This command is missing from several TR4 animations, such as her pedestal pickup animations, her polejump animation, the animation where she gets off at the bottom of the pole, and her prizing objects off the wall animation. Notice that when you use these animations in-game, Lara can no longer grab ledges, crawl, etc. because the game thinks her guns are drawn (this was fixed in TRC). So if your animation has this bug occur, add command 3 to fix it.
+
+4. Die - For baddies, it is for their death animation. It is, oddly enough, used for switches as well, to activate switch triggers when the animation completes.
+
+5. Play Sound - this is used to make sounds heard when a certain frame in the animation is played. The first field specifies which frame makes the sound heard. The second field is a drop-down menu with the available sounds for the object. The third field is also a drop-down menu with these options:
+
+a. Always - The sound is always played. You should choose this for any objects other than Lara.
+b. On Land - The sound is only heard when Lara is on land.
+c. On Water - the sound is only heard when Lara is walking/wading in a body of water.
+
+NOTE 1: If the sound you wish to use is unavailable in the sounds list, add a sound by going to the Sound menu in the main editor window and selecting "add sounds". Check the sounds you wish to use and press "Add Selected".
+
+NOTE 2: Sounds assigned to objects other than a few specially hardcoded slots (e.g. underwater door and switch) will not be heard if an object is used underwater (e.g. a standard door).
+
+6. Play Effect - this is used to play a special effect when a certain frame in the animation is played. The first field specifies which frame plays the effect. The second field is both a text field and a dropdown menu, so you can either select from the given effects or type in your own custom effect number.
+
+TIP: One such custom effect number to be aware of is effect #12, which is the same as the command 3 function noted above, except it occurs in the middle of the animation when the given frame is played. It is useful for Lara's pull-up animations.
+
+TIP: The last two given effects - Play Step Sound for on land or on water - are used to play the texture sound (metal, sand, mud, etc.) that Lara is on, given that you have specified these sounds in the level editor.
+
+## STATEIDs
+
+If you have looked through any object's animations, you have probably noticed that each one has a stateID value assigned to it. A stateID is a value that asks the game engine to respond to the object's animations in a certain manner.
+
+For the LARA object, a stateID can achieve multiple purposes, such as:
+
+1. Allowing Lara to do what she does - applies to just about all stateIDs, the stateID tells the game engine what Lara is doing so that the game engine will let her do it. For example, stateID 71 (crouched) and stateIDs 80, 81, and 84-88 (for crawling maneuvers) all allow Lara to enter crawlspaces. Attempting to use a different stateID in a crawlspace causes Lara to glitch and get stuck standing up through the ceiling.
+
+2. Manipulating the camera - some stateIDs change the camera angle to make things interesting. For example, stateID 25 for Lara's backjump makes the camera face Lara at an angle from the front instead of from the back, and stateIDs 36 and 37 for pushing and pulling blocks makes the camera move to the square on the left (if possible) to watch Lara. When you are making custom animations, you might want to consider manipulating the stateIDs to make some interesting camera angles for your animations, as long as they don't conflict with other stateID purposes.
+
+3. Setting Lara's direction for jumps - The following stateIDs are for Lara's jumps: 3 for a forward jump, 25 for a backward jump, 26 for a jump to the right, 27 for a jump to the left, and 28 for a jump straight up. Each jump has two animations: the second one is the jump itself, while the first one is for setting the grab position command to create the curve of the jump. Whichever stateID this first animation has, determines the direction of the curve of the jump.
+
+4. Determine how Lara reacts to the environment - most stateIDs have hardcoded behaviors that occur when Lara does certain things during a certain stateID. For example, stateID 1 for Lara's run allows her to fall off ledges, but stateIDs 0 (walking), 2 (approach standstill), 16 (walk backwards), and 21-22 (walk sideways) do not allow her to fall.
+
+5. stateID changes - these are explained in detail below. Some stateIDs exist only to serve as stateID changes and not for any actual animations. An example of this is stateID 68 for when Lara flips from a forward to a backward jump or vice versa. In most other cases, the stateID associated with the target animation is used for the stateID change.
+
+For other objects such as baddies and doors, the principle of stateIDs is the same, except points 2 and 3 above will never apply. Some objects (such as those in the ANIMATING slots) don't use different stateIDs, so the value is left at 0.
+
+A list of Lara's stateIDs from TRs 1-4 is provided at the end of this chapter.
+
+## STATEID CHANGES
+
+Some reactions during animations are hardcoded as noted above, but others are not. It seems that the object and the game engine hold a conversation of sorts using stateIDs. You now know how the object communicates to the game engine with its stateIDs. However, the game engine also sends stateIDs of its own for the object to respond to. This can happen for some of the changes in environment around the object, as well as, for the LARA object, almost all the button presses by the player. StateID changes are sets of values that allow the object to respond to these new stateIDs under specific parameters. Each animation can have its own set of stateID changes. You can see them in Wadmerger's animation editor when clicking on the State Change Editor Button ("1>2" button) in the upper toolbar. Each stateID change is structured of 5 values:
+
+1. stateID - Sets which game engine's stateID for the object to respond to. See the IMPORTANT note below.
+
+2. Low frame - Sets the lower boundary of the range of frames within which the object can respond to the new stateID. See the * note below.
+
+3. High frame - sets the upper boundary of the range of frames within which the object can respond to the new stateID. See the * note below.
+
+4. Next animation - The new animation for the object to use when responding.
+
+5. Next frame - The frame to start on in the new animation.
+
+IMPORTANT: The object's current stateID restricts which stateIDs the object can respond to. You cannot simply make up your own responses. For example, with the LARA object, pressing the sprint key while crawling does not generate any stateID from the game engine, so making a new stateID change with stateID 73 for her crouching animation would accomplish absolutely nothing. You would have to edit the game engine to make this work.
+
+Some responses are even hardcoded for only certain animation slots. For example, notice how when Lara vaults a 2-click block, she can either start running from the vault or put her right foot down. This vaulting animation is stateID 2, but alas, if you try making another stateID 2 animation and allow her to optionally break into a run with a stateID change for stateID 1, it will not work. Animations 96 and 150 (grabbing thick and thin ledges or monkeyswing) seem to have hardcoded responses as well, they remain the same even if you delete them. Because of such things you have to keep an open mind and accept when a stateID change just doesn't work the way you want it to.
+
+There are, however, some unused responses for some stateIDs and/or animation slots. For instance, Lara's standing still animation, anim #103 with stateID 2, can respond to stateID 73 for when the player holds the sprint key first before pushing forward. Notice that trying this sequence of keys in any official TR3-5 game brings no response at all from Lara, she is stuck because this stateID change is missing. So it might be worth a shot making a jump from one stateID to another even if you haven't seen it done before. Do not expect it to work, but if it does, then you've discovered a new stateID link.
+
+*The low frame and high frame parameters typically cover the whole animation's frames, but they are more specific for any animation where an object switches from one foot to the other, such as walking or running. With these parameters you can make sure that, for example, when the object's animation is in the frames with his/her left foot on the ground, that his/her next animation is the one starting on the left foot, and not the one starting on the right foot. So this allows the animations to flow better.
+
+## Taking it into your hands
+
+When considering manipulating stateIDs and stateID changes, the best way to start is observing the already existing stateIDs and stateID changes in the object's animations so you can observe what the stateIDs do, and which stateIDs can lead to which new stateIDs. It is pretty safe to assume that the jumps from one stateID to the other that are used already are the only ones possible, but again there are some unused links you might find.
+
+If you are going to make animations for your setup, you should hold off working on them until you know that your setup will work. Make some simple test animations with your stateIDs and stateID changes and give it a go in-game. You need to be able to experiment on your own to piece together a working setup, if one is possible for your intentions.
+
+## LARA'S STATEID LIST
+
+Here is a list of all of Lara's stateIDs from TRs 1-4 ("crouch" means her position on one knee, "crawl" means her position on both hands and both knees):
+
+### TR1
+
+* stateID 0 = walk forwards
+* stateID 1 = run (can rotate left/right)
+* stateID 2 = stand still, or going into stand still (player does not fall of edges)
+* stateID 3 = forward jump, or going into forward jump (player can move left/right)
+* stateID 5 = hop backwards
+* stateIDs 6 and 7 = turn in place
+* stateID 8 = death
+* stateID 9 = falling
+* stateID 10 = hanging onto ledge, or going up/down ladder without feet
+* stateID 11 = mid-air grab (player does not bounce off of walls)
+* stateID 13 = at a standstill underwater
+* stateID 14 = letting go of rope in TR4? (not used)
+* stateID 15 = start a standing jump
+* stateID 16 = walk backwards
+* stateID 17 = swimming
+* stateID 18 = Lara shooting through the water, Lara stops swimming
+* stateID 19 = pulling up (player cannot move; also used for start of death slide)
+* stateID 20 = turning? (not used)
+* stateIDs 21 and 22 = walk sideways
+* stateID 23 = roll in place
+* stateID 24 = slide foward
+* stateID 25 = backwards jump
+* stateID 26 = side jump right
+* stateID 27 = side jump left
+* stateID 28 = jump straight upwards
+* stateID 30 = shimmy left
+* stateID 31 = shimmy right
+* stateID 32 = sliding backwards
+* stateID 33 = swim on surface standstill
+* stateID 34 = swim on surface forward
+* stateID 35 = Jump into water
+* stateID 36 = push forward
+* stateID 37 = pull backwards
+* stateID 38 = push/pull standstill
+* stateID 39 = picking up an object
+* stateID 40 = underwater switch, use lever switch, use push switch
+* stateID 41 = reset lever switch
+* stateID 42 = key use
+* stateID 43 = puzzle use
+* stateID 44 = death underwater
+* stateID 45 = used for dive roll and roll in place (not sure how it differs from 23)
+* stateID 46 = crushed by boulder
+* stateID 47 = swim on surface backwards
+* stateID 48 = swim on surface to left
+* stateID 49 = swim on surface to right
+* stateID 52 = swan dive or going into swan dive
+* stateID 53 = "death mode" swandive (Lara can break her neck at this point), also used for "swan flips" TR2 and on.
+* stateID 54 = handstand
+
+### TR2
+
+* stateID 55 = climb out of water, or go from wading to standing in water
+* stateID 56 = standstill on ladder
+* stateID 57 = climb up ladder
+* stateID 58 = climb left on ladder
+* stateID 60 = climb right on ladder
+* stateID 61 = climb down ladder
+* stateID 65 = wade forwards
+* stateID 66 = roll underwater
+* stateID 67 = pickup flare, pickup underwater?, pickup in crouch? (there are duplicate pickup animations that use both 39 and 67. Weird!)
+* stateID 68 = used for player pressing roll during forward or backward jump (for reversing direction)
+* stateID 70 = zipline
+
+### TR3
+
+* stateID 71 = crouched
+* stateID 72 = crouch roll forward (not used)
+* stateID 73 = sprinting
+* stateID 74 = sprint roll
+* stateID 75 = grab paper-thin ledge, grab monkeyswing
+* stateID 76 = monkeyswing forward
+* stateID 77 = monkeyswing shimmy left
+* stateID 78 = monkeyswing shimmy right
+* stateID 79 = monkeyswing turnaround? (not used)
+* stateID 80 = crawl position
+* stateID 81 = crawl forwards
+* stateID 82 = rotate left monkeyswing
+* stateID 83 = rotate right monkeyswing
+* stateID 84 = turn left in crawl position
+* stateID 85 = turn right in crawl position
+* stateID 86 = crawl backwards
+* stateID 87 = pull up into crouch
+* stateID 88 = slip out from crawlspace
+
+### TR4
+
+* stateID 89 = used for many interactive objects in TR4
+* stateID 90 = rotate left rope, crowbar pickup
+* stateID 91 = rotate right rope
+* stateID 92 = push giant button
+* stateID 93 = trapdoor pull up
+* stateID 95 = use rotating switch (hypostyle hall)
+* stateID 96 = use cog switch
+* stateID 97 = use lever switch
+* stateID 98 = reach-in-hole pickup
+* stateID 99 = standstill pole
+* stateID 100 = climb up pole
+* stateID 101 = slide down pole
+* stateID 102 = rotate left pole
+* stateID 103 = rotate right pole
+* stateID 104 = pull chain switch
+* stateID 105 = turn left in crouched position
+* stateID 106 = turn right in crouched position
+* stateID 107 = shimmy concave corner to left (also with ladders)
+* stateID 108 = shimmy concave corner to right (also with ladders)
+* stateID 109 = shimmy convex corner to left (also with ladders)
+* stateID 110 = shimmy convex corner to right (also with ladders)
+* stateID 111 = standstill rope
+* stateID 112 = climb up rope
+* stateID 113 = swing rope
+* stateID 114 = start swinging rope
+* stateID 115 = go from ladder to shimmy position? (not used)
+* stateID 116 = Approach puzzle/pickup
+* stateID 117 = double doors
+
+We have now covered all the essential elements of Wadmerger in this article. A better understanding can only be gained through use and experimentation with the tool.
+
+![image](https://github.com/user-attachments/assets/0d22d64e-6b9a-4687-8a79-2953e4348ad2)
