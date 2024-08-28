@@ -54,6 +54,8 @@ Below you will find many tutorials that have been sourced from various websites.
 ## Dxtre3D
 - Coming soon
 ## Other tools
+### WAD Editing
+- [When to "Pop" and when to "Push" when building a meshtree](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/When-to-%22Pop%22-and-when-to-%22Push%22-when-building-a-meshtree)
 ### Blender
 - [The Basics of Blender (2.8)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/The-Basics-of-Blender-(2.8))
 - [Exporting objects from a TRLE Wad with texturing to Blender for conversion to OBJ](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Exporting-objects-from-a-TRLE-Wad-with-texturing-to-Blender-for-conversion-to-OBJ)
