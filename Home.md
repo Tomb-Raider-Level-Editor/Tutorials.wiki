@@ -55,6 +55,9 @@ Below you will find many tutorials that have been sourced from various websites.
 - Coming soon
 ## Other tools
 ### WAD Editing
+- [WADMerger - Basics](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/WADMerger-%E2%80%90-Basics)
+- [WADmerger ‐ Intermediate Tutorial](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/WADmerger-%E2%80%90-Intermediate-Tutorial)
+- [WADmerger ‐ Advanced tutorial](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/WADmerger-%E2%80%90-Advanced-tutorial)
 - [When to "Pop" and when to "Push" when building a meshtree](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/When-to-%22Pop%22-and-when-to-%22Push%22-when-building-a-meshtree)
 ### Blender
 - [The Basics of Blender (2.8)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/The-Basics-of-Blender-(2.8))
