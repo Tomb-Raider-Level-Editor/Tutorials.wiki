@@ -54,65 +54,46 @@ The section you will be using is the Wad editing area outlined in red in the pic
 
 ### The top Toolbar: listed in order (from left to right)
 
-Options: 
-displays options screen. You can set-up the folders from TRLE and change skins in this.
+* Options: displays options screen. You can set-up the folders from TRLE and change skins in this.
 
-Use Smartcopy: 
-It it's pressed Smartcopy is used. If not, Smartcopy is ignored.
+* Use Smartcopy: It it's pressed Smartcopy is used. If not, Smartcopy is ignored.
 
-Moveable: 
-Displays the movables in the list.
+* Moveable: Displays the movables in the list.
 
-Static: 
-Displays static meshes in the list.
+* Static: Displays static meshes in the list.
 
-Sprites: 
-Displays sprites in the list.
+* Sprites: Displays sprites in the list.
 
-About: 
-Displays the about dialog. It contains the names of the people working on WADMerger (including the skins and documentation).
+* About: Displays the about dialog. It contains the names of the people working on WADMerger (including the skins and documentation).
 
 ### The Main Buttons
 
-"Load WAD": 
-Click this Button under the left window to load an existing WAD, which you want to work on. Click the Load Button under the right window to load a WAD, from which you want to copy objects.
+* "Load WAD": Click this Button under the left window to load an existing WAD, which you want to work on. Click the Load Button under the right window to load a WAD, from which you want to copy objects.
 
-"Save WAD": 
-Use this Button to save your edited WAD.
+* "Save WAD": Use this Button to save your edited WAD.
 
-"New WAD": 
-Click on this Button, if you want to build a completely new WAD.
+* "New WAD": Click on this Button, if you want to build a completely new WAD.
 
-"Load TR": 
-This Button will load a TR level, (TR1-5). From which you can copy objects NOTE this function does not always work with Tr 4 Levels.
+* "Load TR": This Button will load a TR level, (TR1-5). From which you can copy objects NOTE this function does not always work with Tr 4 Levels.
 
-" <<DELETE": 
-Deletes the selected moveable in the WAD you are editing.
+* " <<DELETE": Deletes the selected moveable in the WAD you are editing.
 
-" <<Copy": 
-Copies the moveable, mesh or sprite you selected on the right to the left list.
-If you already have the object in your WAD you will be asked whether you want to overwrite it.
+* " <<Copy": Copies the moveable, mesh or sprite you selected on the right to the left list.
+* If you already have the object in your WAD you will be asked whether you want to overwrite it.
 
-"<<Rename": 
-With this Button an object can be copied into another Slot. A dialog will ask you for the new slot name
+* "<<Rename": With this Button an object can be copied into another Slot. A dialog will ask you for the new slot name
 
-"import": 
-Will show a dialog to load a moveable and add it.
+* "import": Will show a dialog to load a moveable and add it.
 
-"Export": 
-Will show a dialog to save the selected moveable to a file.
+* "Export": Will show a dialog to save the selected moveable to a file.
 
-"ADD Texture": 
-Will show a dialog to load an image file and add it to the texture data. You will use it with StrPix, when texturing objects you have created.
+* "ADD Texture": Will show a dialog to load an image file and add it to the texture data. You will use it with StrPix, when texturing objects you have created.
 
-"Empty": 
-Will make this moveable or static empty. It will be invisible in the game. You must use this on SKIN_JOINTS when using TR1-3 outfits else TR will crash.
+* "Empty": Will make this moveable or static empty. It will be invisible in the game. You must use this on SKIN_JOINTS when using TR1-3 outfits else TR will crash.
 
-"Create new": 
-Creates a total new object. You will be asked for the name. After creating it, the object will be empty. In the animation editor you can add meshes to it (meshes can be created using StrPix).
+* "Create new": Creates a total new object. You will be asked for the name. After creating it, the object will be empty. In the animation editor you can add meshes to it (meshes can be created using StrPix).
 
-"Make Shatter": 
-This button opens the shatter wizard which allows you to make shootable walls and windows upto 8 clicks high.
+* "Make Shatter": This button opens the shatter wizard which allows you to make shootable walls and windows upto 8 clicks high.
 
 Note you must have the texture you want to use saved as a bmp or jpg format file, and it must be no larger than 128 x 128 pixels in size.
 
