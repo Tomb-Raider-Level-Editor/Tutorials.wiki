@@ -209,4 +209,197 @@ Click the load wad button under the left hand window - a new window opens displa
 
 ![image](https://github.com/user-attachments/assets/d8c5a7a9-4f2d-43dd-84f3-e5e94bb48789)
 
+# Chapter 2: The First Steps in the Animations Editor
 
+We now move on to probably the most interesting, and difficult part of Wadmerger: the Animation Editor. Before we begin, it's important to clarify some fundamental ideas. These are the following:
+
+## Slot
+
+A Slot designates a "container" specified in the program code of TR for objects, which possesses completely determined characteristics. For example: Altogether there are 525 Slots in TR, each slot stands here for an object from TR4. If you go through the objects in your Wad in the LE in the Object Window, the names of the objects are the names of the Slots they are in. In order to make the different characteristics clear, let's take the Harpy and the Crocodile Slots as examples. If you copy an opponent to the Harpy Slot, then the program code regards the opponent automatically as a Harpy and the opponent can in theory fly (however only in theory). If you copied it into the Crocodile Slot, then the opponent could swim under water.
+
+NOTE: If you want to make an opponent or trap from another TR game function in the LE then it's best to look for a Slot, in which a TR4 opponent sits, which possesses the same and/or similar characteristics, to the object from the other TR game. If the opponent can poison, but not fly, then only the Scorpion Slot is applicable, since it and the Harpy in TR4 are the only opponents, who can poison. And an opponent would fly in the Harpy Slot, so only the Scorpion Slot remains. If you copyan object into another Slot, then only the "appearance" is exchanged; the object actually takes over automatically the characteristics of the opponent that was originally in the Slot, i.e. an eagle in the Harpy Slot is not exactly the same as when shot it dies like a Harpy. Unfortunatley you cannot change that, since the characteristics of the Slots are firmly integrated in the program code. With enemies from other TR games there is also an issue with different State Ids which affect the behaviour of the enemy, but that subject deserves a separate topic. In brief summary, you cannot simply copy an enemy from an earlier TR game into a wad for TR4 and expect the enemy to function properly as it did in its native game engine. StateIDs will be discussed in Chapter 4.
+
+## Mesh
+
+A Mesh is a "part of the body" of an object. A Mesh consists of many polygons and is the "raw material", of which each object is composed. We can take Lara's head as an example, likewise her hands, legs, arms, and torso are all meshes. Objects consist in principle only of meshes, with each one having a number (Mesh 1, Mesh 2, Mesh 3...).
+
+## Animation
+
+An animation is simply a series of slightly different pictures known as frames. The human eye can notice only pictures; if many pictures are played very fast one after the other, then it appears to us as movement. We will create a simple animation, which is nine frames long. In each frame a snake's head will turn 10 degrees further to the right, at the end we'll have an animation, in which the head turns 90 degrees to the right. At the beginning you downloaded a small Wad (Snake.wad). We are now going to work with this Wad. It contains the snake from the TR3 Temple level in the Scorpion Slot. Start Wadmerger and load the Wad in the left hand window. click on the object "Scorpion" and then on the Button "Animation Editor". If the camera is automatically rotating, click the Auto Rotate Button (3rd Button from the left) to stop the object from rotating, and then click on the Reset View Button (with the small camera) in order to centre the camera.
+
+Now we'll look at this window more closely.
+
+![image](https://github.com/user-attachments/assets/ba70c9f8-4792-4029-b601-5893862ebffc)
+
+In the above diagram, the Buttons are divided into green and red Areas; everything within a green border has something to do with the generation of animations; all red on the other hand refers to the building of objects, and the possibility to rebuild objects from other TR games for our LE so that they function correctly. Let's start with the simpler part, namely the Animations.
+
+First the Button explanation (the upper, green Toolbar Buttons), from left to right:
+
+### The square arrow (Move button)
+
+With this Button, one can move the object in an animation forward, back (the z axis), to the left or to the right (the x axis), or up and down (the y axis). If no animation is selected; you can arrange the Meshes of an object and can push for example the head under the legs. 0.25 is equivalent to 1 click, so for example moving the object to 0.5 on the Z axis would move the object forward 2 clicks, making it appear on the edge of the square.
+
+NOTE: The y axis is upside-down in the game engine. Thus as the y value grows more negative, the object is raised higher, not lower, and vice versa.
+
+The move button only changes the visual position of the object, not the actual position. The actual position can only be updated by either using the speed/acceleration fields explained in Chapter 3, or with a set position command explained in Chapter 4.
+
+### The round arrow: (Rotate Button)
+
+Clicking on this Button enables us to rotate a Mesh in all directions. Mainly with this Button, the illusion of a movement is produced.
+
+### The little man with the circle: (Auto Rotate Object Button)
+
+This button stops/starts the object rotating in the viewing window.
+
+### The little man with the arrow in the hand: (Auto Animate Button)
+
+A click on this Button plays the current animation, clicking again stops it.
+
+### The camera (Reset View)
+
+Clicking it returns the camera to the default position.
+
+### The 2nd little man with an arrow (Animation Wizard Button)
+
+Here one can start the Animation Wizard (animation assistant). Details further down.
+
+### The little man with a blue + (Add a new frame)
+
+With this Button, one can extend the animation by a frame. It duplicates the frame currently selected.
+
+### The little man with the red X: (Delete current frame Button)
+
+This Button deletes the currently selected frame.
+
+### Sub-section: Objects frame
+
+This section allows you to view certain objects together. For example if you open the Lara Vehicle Extra animations you can also select te Motorbike from the drop-down list and view both objects animations being played together.
+
+### Sub-section: Render Options frame
+
+By default the Animate button is selected for viewing animations. To edit textures click the Model button.
+
+- V button - to view mesh Vertices
+- L button - to view mesh Lines
+- F button - to view textured meshes
+- Grid button - to view floor grid
+
+The upper red toolbar buttons will be explained in the next chapter.
+
+Now a short description of the lower green area.
+
+In the Current Animation Drop Down menu, you can see all the animations of the object listed. Select each one to view it.
+
+With one click on Add an additional animation is added to the object. You cannot delete an Animation in Wadmerger. the 'Remove' is deactivated at present. An alternative to this is to go to the frames menu and select "delete all frames" to delete all frames in the selected animation.
+
+The Button Chain Plays back all animations in a chain. If for example an object's animations are arranged such that after Anim 1 Anim 3 is played and after Anim 3 Anim 4, is played with one click on this Button, all three Anims are sequentially played back.
+
+With one click on Replay the animation will loop upon playback.
+
+We'll leave the Mesh editor and the red Buttons for now. Next we'll look at the functions of the mouse.
+
+### Mouse Functions
+
+If you click with the right mouse button on a Mesh, it will select it.
+
+Hold simultaneously ALT and the right mouse button - moving the mouse will zoom in & out.
+
+By holding only the right mouse button pressed and moving the mouse, you can turn the object in any direction.
+Finally one can shift the entire view by holding both the Shift key and the right mouse button.
+
+To return again to the original view, click on the camera button.
+
+Now, we venture into our first animation.
+
+## Making an animation
+
+Using the Snake wad as an example, ensure that the camera is not revolving and press the camera button to get the original camera perspective back.
+
+Select Animation 0. Pull the slider under the menu, in which you can select the animation number, all the way to the right in order to select the last frame. With this slider, frames of an Animation can be effortlessly selected. Now add an additional frame by clicking on the Add Frame Button (Button with the blue +).
+
+Now click with the right mouse button on the head of the snake; the Head Mesh is now selected.
+
+Now click on the round arrow and you should see three axis lines with coloured spheres at the ends also a little window, into which values for the "x, y, z" axes may be entered.
+
+The three lines stand for the three axes, around which objects in the three-dimensional room can be moved. With the red sphere at the end of the red X axis you can turn a Mesh to the left or to the right; with the blue sphere at the end of the blue Z axis you can tilt a Mesh, with the green sphere at the end of the green Y axis, you can rotate a Mesh towards the top or bottom. Yes, very important, we said rotate and not move. With an animation there is a difference, whether one says, one moves a Mesh or one rotates a Mesh. If one moves a mesh, it "leaves" its original place, therefore it separates itself from the rest of the object and places itself some centimetres or metres away in any direction, from the remainder of the object. The moving of a single Mesh is not supported by the LE however (also it would look somewhat strange, if the head of an opponent removed itself). Therefore one can only move the total object (multiple meshes) with the movement Button ("Move button with the 4 arrows) and not single Meshes within that complex object.
+
+NOTE: If an object consists only of one mesh, then it can be moved. If one rotates a Mesh on the other hand, it remains at its current place and "leans" itself only in the corresponding direction. We can rotate the Mesh directly by clicking and dragging one of the spheres with the mouse; it's more exact however with the new window. Here one can input the number of degrees behind X, Y or Z, which you want to turn the Mesh. Input 10 in X, and the mesh revolves around 10 degrees to the left.
+
+NOTE: If you experience very slow or no movement using these toggle spheres, try going into your Options menu and adjust the Animation Editor Undo Buffer Size to 0.
+
+Now input in Z 40 so that the head moves down some degrees. Now close the window and add a further frame. Repeat the procedure, only input 45 instead of 40 so that the head tilts further down. Add three more frames - enter successively in Z 50, 55 and 60. When the animation is viewed you should now see the snake move its head down at the end of the Animation. Congratulations, you have just generated your first custom animation!
+
+Now perhaps you're thinking, longer animations with several hundred frames will be very complex to create in this manner. It can be achieved in an easier way with the Animation Wizard.
+
+Delete the last 5 frames (the Button with the red X) and start the Animation Wizard.
+
+Step 1 - Welcome to the Animation Wizard - Click once on Next
+
+Step 2 - First frame of animation - move the window so that you can reach the Buttons. Select again the head and click on the Rotate Button. Input in Z a value of 45, click OK in this small window and click on Next in the Wizard. This step has generated the first frame of the animation,
+
+Step 3 - Last Frame of animation - Now input in Z 60, click OK in small window and click again on Next. This step has generated the last frame of the animation.
+
+Step 4 - Animation Length - Input 5 in the upper field; this tells the program that the animation should be 5 frames long. Enter 41 in the field; the original animation had 40 frames and we are adding an additional 5 frames to the end of the animation; our new Animation will start on frame 41.
+
+Click on Finish and Wadmerger generates the animation automatically. To view it click the Auto Animate Button. The result is the same animation produced much more quickly.
+
+Should you make a mistake, it can be undone with the Edit > Undo command (Ctrl+Z).
+
+NOTE: The object's position can appear incorrectly while using the Animation Wizard. Here is a way to avoid this bug: Have both the first and last frames finished in the normal animation editor, and select frame >copy with the last frame selected. Then select the first frame and start the wizard. Click next twice and then select the main window and do Ctrl+V or use Frame > Paste (replace) to paste in the last frame. This way you have it use two frames that have been finished beforehand, so you know that they are correctly positioned. Click next and, because of this method, you need to add one more frame than you intend to use, and then click Finish.
+
+Review the animation and remove any extra frames at the end of the sequence.
+
+These are all the menu commands in the animation editor:
+### Toolbar Menu
+
+* File> Save Wad
+* File> Quit
+* Edit> Undo
+* Meshes> Move Center
+* Meshes> Scale
+* Frame> Copy
+* Frame> Paste (Replace)
+* Frame> Paste (Insert)
+* Frame> Delete all frames
+* Frame> Set position for all frames
+* Frame> Set rotation for all frames
+* Animation> Add to AniFile
+* Animation> Copy
+* Animation> Paste (replace)
+* Animation> Paste (add to current)
+* Animation> Paste (play)Animation> Export
+* Animation> Import (replace)
+* Animation> Import (add to current)
+* Animation> Invert animation
+* View> Frame calculating
+* Sound> Add sounds
+* Textures> Import
+* Cutscenes> Load cutscene
+* Collision> Disable collision (frame)
+* Collision> Calculate collision (frame)
+* Collision> Calculate collision (animation)
+* Collision> Show Bounding Box
+* Collision> Disable mesh sphere
+* Collision> Show mesh sphere
+
+You can save your animation changes in your wad using the menu File > Save Wad. Alternatively, when you close the Animation Editor window (File> Quit) you will be asked if you want to save changes. If so, click Yes and then click the Save Wad button in the Main Wadmerger window to save the changes permanently. When creating animations, Edit> Undo (Ctrl+Z) will undo the previous animation you made.
+
+- Meshes> Move Center - This allows you to move the point of a "parent" mesh at which its "child" meshes connect. The relationships between meshes are explained in the next chapter.
+
+- Meshes> Scale - Use this function to resize an entire object. For example entering values of 0.5 in all three axes (x,y,z) will reduce the object size by half.
+
+- The Frame >Copy command will copy a frame and the Frame > Paste (add to current) command will insert the copied animation after the current one. The Paste>Replace command will replace the current frame by the one you copied. With Frame >Delete all frames you can remove all frames from the current animation. Both commands "Set position for all frames" and "Set rotation for all frames" are also quite useful. An object in an animation moved with the Move Button to a certain place and you want the object to remain there in each FRAME, simply select it and click' Set position for all frames" this places the object at the same place in each frame The same applies to the rotation, only that here it determines, that the head of the snake is for example turned 60 degrees to the right in all frames.
+
+The Animation menu works similarly to the frame menu, except you can also export and import frames to/from external files. The "invert animation" option orders the frames in reverse order, so the animation is backwards from before. The collision menu allows you to have the program calculate the collision box for either the current frame or the current animation, as well as delete the collision box from the current frame. Newer WADMerger versions calculate the box more accurately than the version in which this feature was introduced. One last reference: When closing the Animation Editor a message appears "Save Changes?" click "Yes". Nevertheless click the 'SAVE WAD' Button because sometimes the changes are not stored.
+
+Bug warning: If you are viewing an object from a WAD or TR file loaded on the right side of the WADMerger interface, clicking "Yes" for "Save changes?" may change the corresponding object on the left side.
+
+* Sound> Add sounds: allows you to add new sound samples to an object. The sounds can then be assigned using the Animation Commands.
+
+* Textures> Import: Allows you to add new textures to an object of any size up to 256 x 256 pixels.
+
+* Cutscenes> Load cutscene - Function not known.
+
+## Exercise for you to try
+
+Use animation zero and generate a completely new animation in which the snake moves its head (Mesh 11) downward by 15 degrees then back up by 15 degrees and repeats these movements three times. Altogether the animation should have 30 frames. Keep a secure copy of your wad, so that it's the original for future chapters.
