@@ -1,5 +1,7 @@
 By Jonny (Heckler on TRF)
 
+---
+
 We all face it: the project killer called Blank Canvas Syndrome. Sometimes you'll have the editor open, a theme in mind, but no idea where to start. Or you've started but you've hit a blank with maintaining the flow and now it's just no fun anymore.
 
 This little guide provides some formulaic strategies to break through it and build without losing pace.
