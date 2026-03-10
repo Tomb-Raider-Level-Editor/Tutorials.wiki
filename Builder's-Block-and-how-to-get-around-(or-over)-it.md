@@ -7,7 +7,7 @@ We all face it: the project killer called Blank Canvas Syndrome. Sometimes you'l
 This little guide provides some formulaic strategies to break through it and build without losing pace.
 
 
-The "Seed" Approach
+## The "Seed" Approach
 
 Instead of trying to design your entire level at once, start with a single, interesting element. This "seed" provides a focal point and helps you build outwards.
 
@@ -20,14 +20,14 @@ A room with a unique lighting setup.
 This element dictates the player's initial focus and suggests a direction or purpose. The level design then becomes about leading the player to or from this element.
 
 
-"Traversal First" Design:
+## "Traversal First" Design:
 
 Prioritize the player's movement and traversal through the space. Design the geometry to cater for and enhance Lara's moves. Traversal becomes the driving force of your design. The level becomes a playground for Lara's abilities and the "why" follows.
 Start with a series of challenging jumps, climbs, or slides and build the environment around that
 Design rooms and corridors to lead the player into the sequence and provide a logical exit.
 
 
-"Atmosphere and Mood" Focus
+## "Atmosphere and Mood" Focus
 
 Begin by establishing the desired atmosphere or mood of the level. This will guide your design choices.
 
@@ -36,13 +36,13 @@ Same applies to "I want this level to feel vast and awe-inspiring". You'd go for
 
 While this feels like a "duh captain obvious" step to take, you'd be surprised at how much structure acknowledging and sticking to a simple decision can provide.
 
-Puzzle driven layouts
+## Puzzle driven layouts
 
 Design your level around a central puzzle or series of puzzles.
 Let's say the player needs to unlock a door by manipulating a series of levers. The answer is clear. Design a network of interconnected rooms where each lever is found
 
 
-Geometry Mutation
+## Geometry Mutation
 
 Start Simple:
 Create a basic square or rectangular room.
@@ -54,14 +54,14 @@ Build around it to connect these parts
 This approach creates unpredictable and interesting geometry, forces you to adapt your usual building method to the random changes and can lead to unusual and memorable level layouts.
 
 
-Ethical Plagiarism
+## Ethical Plagiarism
 
 This involves taking into account the overall progression or structure of an existing level (from another TR game or even a completely different game) and adapting or translating your vision of it to your own level. You're not copying things directly, but you're borrowing snippets of the way the player moves through the space and the sequence of challenges.
 
 This is not limited to games though. You can "plagiarize" the layout of your home or any place familiar to you and translate that into the level's map.
 
 
-The "I Tripped and Fell into a Level Layout" method
+## The "I Tripped and Fell into a Level Layout" method
 
 Use a random scribble as a base for your level layout. This forces you to create connections and flow from an abstract starting point, embrace the chaos!
 This is a great way to get your creative spark "sparking" because:
@@ -71,7 +71,7 @@ Forces you to be creative in how you connect spaces, stimulating a sort of a mot
 Can result in a very memorable and unconventional level, even if it feels a little rough or accidental. Refinement stage can iron things out
 
 
-The Rule of Three
+## The Rule of Three
 
 Design encounters and challenges in sets of three, with increasing complexity or variation.
 Start with a simple jump, then a tricky jump, then a jump with a dead end or a trap.
@@ -82,7 +82,7 @@ While it seems silly, The 3-everything rule provides a natural progression of di
 
 
 
-General tips
+## General tips
 Don't worry about polish early. In the initial building stages, focus on getting the basic layout and flow working. Don't get bogged down in texturing, lighting, or object placement. Those come later.
 Play other levels and games for inspiration
 Limit your starting palette. When you begin, restrict yourself to a small set of textures and objects. This forces you to be creative with the basic geometry and prevents you from getting overwhelmed by options.
