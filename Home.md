@@ -1,5 +1,7 @@
-Welcome to the Tutorials wiki!
+# Welcome to the Tutorials wiki!
+
 Please note these pages are under heavy reconstruction
+
 # What's TRLE?
 Tomb Raider Level Editor (TRLE) is a set of tools used to create levels for the classic Tomb Raider engines by Core Design. After its official release back in 2000, the toolset has seen improvements by community members over the years with the creation of new editors, patches, and engines. Thousands of levels have been created over time by fans, and they all can be played for free!
 # What's this wiki for?
@@ -7,9 +9,11 @@ This wiki's aim is to be the go-to resource for everything related to TRLE, so i
 # Tutorial index
 Below you will find many tutorials that have been sourced from various websites. The structure is based on Titak's indexing of TR forums tutorials, so special thanks to her!
 ## Basics
-- [Starter guide](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Starter-guide): Different TRLE tools and engines offer different capabilities, so it is up to you to choose what you want to work with. You will find a list of engines and editors to help you choose what you're looking for.
+- [Info guide](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Starter-guide): Different TRLE tools and engines offer different capabilities, so it is up to you to choose what you want to work with. You will find a list of engines and editors to help you choose what you're looking for.
 - [Introductory tutorials](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Introductory-tutorials): These tutorials cover the usage of different editors to build a level.
 ## TRLE
+Below you will find pages listing tutorials specific to each tool.
+- [Tomb Editor](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Tomb-Editor:-Tutorial-Index)
 ### Essentials
 - [Making a Playable Folder](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Making-a-Playable-Folder)
 - [Building Atmosphere](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Building-Atmosphere)
