@@ -1,5 +1,5 @@
 # TR engines and patches
-All classic engines (TR1 through 5) offer the same capabilities seen in their respective games. With fan patches such as TR1X, TR2main, and the tomb patches, they are easier to work with due to some limitations being expanded. Below is a list of patches/engines that offer extended capabilities.
+All classic engines (TR1 through 5) offer the same capabilities seen in their respective games. With fan patches such as TRX, TR2main, and the tomb patches, they are easier to work with due to some limitations being expanded. Below is a list of patches/engines that offer extended capabilities.
 ## TR Engine Patcher (TREP)
 TREP is used to patch the original tomb4.exe for modifications and some new capabilities by checking some boxes and changing some values.
 ## TR Next-Generation (TRNG)
