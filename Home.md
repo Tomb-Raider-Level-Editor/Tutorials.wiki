@@ -20,16 +20,16 @@ Below you will find pages listing tutorials specific to each tool.
 
 ## Engines
 - TR4 (Vanilla TRLE)
-- TR Next-Generation (TRNG)
+- [TR Next-Generation (TRNG)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TR-Next%E2%80%90Generation:-Tutorial-Index)
 - TRX
-- TombEngine (TEN)
+- [TombEngine (TEN)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TombEngine:-Tutorial-Index)
 
 ## Patchers
 - TR Engine Patcher (TREP)
 - FLexible Engine Patcher (FLEP)
 
-## Tools
-
+## Misc
+- Other tools
 
 ### Essentials
 - [Making a Playable Folder](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Making-a-Playable-Folder)
@@ -38,11 +38,7 @@ Below you will find pages listing tutorials specific to each tool.
 - [Beta Testing](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Beta-Testing)
 - [Project Fix Lara](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Project-Fix-Lara)
 ## TRNG
-- [Script reference manual](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Script-reference-manual)
-- [Feature demo files](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Feature-demo-files)
-- [Scripting - Parameters (move a Static)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Scripting-%E2%80%90-Parameters-(move-a-Static))
-- [Organizer Tutorial](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Organizer-Tutorial)
-- [TRNG Scripting Tutorial Series](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TRNG-Scripting-Tutorial-Series)
+
 ## Tomb Editor
 - [Diagonal Geometry - Dos and don'ts](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Diagonal-geometry-%E2%80%90-what-you-can't-do)
 - [Room import/export](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Room-import-export)
