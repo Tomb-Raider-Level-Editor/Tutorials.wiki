@@ -35,4 +35,4 @@ This section usually showcases new TEN features and new TEN workflow tutorials
 - [Pro Lighting](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Pro%E2%80%90Lighting)
 - [Creating a WAD2 file for TEN](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-Creating-your-own-wad2-file)
 
-- More tutorials coming soon.
+More tutorials coming soon.
