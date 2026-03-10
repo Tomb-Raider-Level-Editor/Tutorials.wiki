@@ -44,6 +44,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - [Underwater Interactables Puzzles and Keys](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Underwater-Interactables,-Puzzles-and-Keys)
 - [Getting Tomb Editor & Tomb Engine to work on Linux](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Using-Tomb-Editor-and-TombEngine-with-WineHQ-(for-building-levels-on-Linux))
 - [Pro Lighting](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Pro%E2%80%90Lighting)
+- [igging and Skinning Workflow Tutorial (WIP)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Rigging-and-Skinning-Workflow-Tutorial-(WIP))
 - [Creating Static main menu like in TR1-3](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Creating-Static-main-menu-like-in-TR1%E2%80%903)
 - [Infinite Boulder setup](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Infinite-Boulder)
 - [Making Custom Font](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-Making-Custom-Fonts)
