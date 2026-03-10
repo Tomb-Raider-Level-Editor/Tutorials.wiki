@@ -1,4 +1,5 @@
 Welcome to the Tutorials wiki!
+Please note these pages are under heavy reconstruction
 # What's TRLE?
 Tomb Raider Level Editor (TRLE) is a set of tools used to create levels for the classic Tomb Raider engines by Core Design. After its official release back in 2000, the toolset has seen improvements by community members over the years with the creation of new editors, patches, and engines. Thousands of levels have been created over time by fans, and they all can be played for free!
 # What's this wiki for?
