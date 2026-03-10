@@ -1,4 +1,5 @@
-This page is for Next-Generation Level Editor (NGLE). It is considered outdated.
+This page is for Next-Generation Level Editor (NGLE).
+It is considered outdated.
 
 # Starting guides
 - [AgentXP's Tutorial](https://www.youtube.com/playlist?list=PLIhn_WbUXokEcSObMqFh36IxOk807axYf)
