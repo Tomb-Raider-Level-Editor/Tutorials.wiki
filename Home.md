@@ -13,27 +13,27 @@ Below you will find many tutorials that have been sourced from various websites.
 - [Resource links](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Resource-links): Links with helpful resources to download tools and assets.
 ## TRLE
 Below you will find pages listing tutorials specific to each tool.
-## Level Editors
+### Level Editors
 - [Winroomeditor (Vanilla editor)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Winroomedit:-Tutorial-Index)
 - Dxtre3D
 - [Next-Generation Level Editor (NGLE)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Next%E2%80%90Generation-Level-Editor:-Tutorial-Index)
 - [Tomb Editor (TE)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Tomb-Editor:-Tutorial-Index)
 
-## Engines
+### Engines
 - TR4 (Vanilla TRLE)
 - [TR Next-Generation (TRNG)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TR-Next%E2%80%90Generation:-Tutorial-Index)
 - TRX
 - [TombEngine (TEN)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TombEngine:-Tutorial-Index)
 
-## Patchers
+### Patchers
 - TR Engine Patcher (TREP)
 - FLexible Engine Patcher (FLEP)
 
-## Misc
+### Misc
 - [Other tools](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Other-tools:-Tutorial-Index)
-- Archived tutorials
+- Tips
 
-### Essentials
+## Extra Tips
 - [Making a Playable Folder](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Making-a-Playable-Folder)
 - [Building Atmosphere](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Building-Atmosphere)
 - [Building Gameplay](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Building-Gameplay)
