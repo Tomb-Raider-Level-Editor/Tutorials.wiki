@@ -1,4 +1,4 @@
-# Setup
+# Starting
 - title link
 - title link
 
@@ -17,3 +17,5 @@
 # Other interactive objects
 - title link
 - title link
+
+# Special setups
