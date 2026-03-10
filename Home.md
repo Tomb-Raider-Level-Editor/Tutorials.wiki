@@ -15,6 +15,7 @@ Below you will find many tutorials that have been sourced from various websites.
 Below you will find pages listing tutorials specific to each tool.
 ## Level Editors
 - [Winroomeditor (Vanilla editor)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Winroomedit:-Tutorial-Index)
+- Dxtre3D
 - [Next-Generation Level Editor (NGLE)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Next%E2%80%90Generation-Level-Editor:-Tutorial-Index)
 - [Tomb Editor (TE)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Tomb-Editor:-Tutorial-Index)
 
@@ -30,13 +31,14 @@ Below you will find pages listing tutorials specific to each tool.
 
 ## Misc
 - Other tools
+- Archived tutorials
 
 ### Essentials
 - [Making a Playable Folder](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Making-a-Playable-Folder)
 - [Building Atmosphere](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Building-Atmosphere)
 - [Building Gameplay](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Building-Gameplay)
 - [Beta Testing](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Beta-Testing)
-- [Project Fix Lara](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Project-Fix-Lara)
+
 ## TRNG
 
 ## Tomb Editor
@@ -49,32 +51,7 @@ Below you will find pages listing tutorials specific to each tool.
 - [Using TRNG plugin triggers](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Using-TRNG-plugin-triggers)
 - [How to set up TR1-3 levels](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/How-to-set-up-TR1%E2%80%903%E2%80%90Levels-(Basics))
 - More coming soon
-## Tomb Engine
-- [Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Exploring-the-TEN-workflow)
-- [Tomb Engine Beginners Tutorial - Full Playable Level](https://tombengine.com/docs/tomb-engine-beginners-tutorial-full-playable-level/)
-- [Importing a TRNG level into TEN](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Importing-a-TRNG-level-into-TEN)
-- [How to start building a project and a new level](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-How-to-start-building-a-new-project,-a-new-level)
-- [Creating a WAD2 file for TEN](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-Creating-your-own-wad2-file)
-- [Node Editor Tutorial](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN-%E2%80%90-Node-editor-Tutorial)
-- [Ammo Counter](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN-Ammo-Counter-2.0)
-- [Lua Basics Tutorial](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN-%E2%80%90-Lua-basics-tutorial)
-- [Making Subtitles with voice soundtrack channel](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Making-subtitles-with-voice-soundtrack-channel)
-- [Underwater Interactables Puzzles and Keys](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Underwater-Interactables,-Puzzles-and-Keys)
-- [Getting Tomb Editor & Tomb Engine to work on Linux](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Using-Tomb-Editor-and-TombEngine-with-WineHQ-(for-building-levels-on-Linux))
-- [Pro Lighting](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Pro%E2%80%90Lighting)
-- [Rigging and Skinning Workflow Tutorial (WIP)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Rigging-and-Skinning-Workflow-Tutorial-(WIP))
-- [Creating Static main menu like in TR1-3](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Creating-Static-main-menu-like-in-TR1%E2%80%903)
-- [Infinite Boulder setup](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Infinite-Boulder)
-- [Making Custom Font](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-Making-Custom-Fonts)
-- [Soft Collision for Static objects setup](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Soft-Collision-for-static-objects)
-- [Doppleganger setup](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-Doppelganger-setup)
-- [Sophia Leigh Setup](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Sophia-Leigh-setup)
-- [TEN new pushable system](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-New-Pushable-System)
-- [Shadowy's Micro scripts for use in TEN](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Shadowy's-Micro-Scripts)
-- [Changing string and coordinate of a pickup](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-change-name-and-coordinate-of-Pickup-Inventory)
-- More tutorials coming soon.
-## Dxtre3D
-- Coming soon
+
 ## Other tools
 ### WAD Editing
 - [WADMerger - Basics](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/WADMerger-%E2%80%90-Basics)
