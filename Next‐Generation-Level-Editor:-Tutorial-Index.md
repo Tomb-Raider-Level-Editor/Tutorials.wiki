@@ -1,4 +1,5 @@
 This page is for Next-Generation Level Editor (NGLE).
+
 It is considered outdated.
 
 # Starting guides
