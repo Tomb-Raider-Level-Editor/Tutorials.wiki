@@ -1,5 +1,8 @@
 Engine-specific tutorials for TRNG.
 
+## Essentials
+- [Project Fix Lara](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Project-Fix-Lara)
+
 ## General scripting
 - [Script reference manual](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Script-reference-manual)
 - [TRNG Scripting Tutorial Series](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TRNG-Scripting-Tutorial-Series)
