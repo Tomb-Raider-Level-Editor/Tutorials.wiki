@@ -16,7 +16,7 @@ Actively being developed.
 - [Shadowy's Micro scripts for use in TEN](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Shadowy's-Micro-Scripts)
 - [Ammo Counter](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN-Ammo-Counter-2.0)
 
-## TombEngine Specific 
+## TombEngine Specific tutorials
 This section usually showcases new TEN features and new TEN workflow tutorials
 - [Rigging and Skinning Workflow Tutorial (WIP)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Rigging-and-Skinning-Workflow-Tutorial-(WIP))
 - [Making Custom Font](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-Making-Custom-Fonts)
