@@ -83,12 +83,12 @@ While it seems silly, The 3-everything rule provides a natural progression of di
 
 
 ## General tips
-Don't worry about polish early. In the initial building stages, focus on getting the basic layout and flow working. Don't get bogged down in texturing, lighting, or object placement. Those come later.
-Play other levels and games for inspiration
-Limit your starting palette. When you begin, restrict yourself to a small set of textures and objects. This forces you to be creative with the basic geometry and prevents you from getting overwhelmed by options.
-Establish key landmarks: Create a few distinct visual landmarks early on. These can act as navigational aids and help you maintain a sense of direction.
-Playtest early and often. Test your level frequently, even in its rough form. This will help you identify flow problems early on and make adjustments.
-Embrace iteration. Level design is an iterative process. Be prepared to change your layout, remove rooms, or redesign sections that aren't working.
+- Don't worry about polish early. In the initial building stages, focus on getting the basic layout and flow working. Don't get bogged down in texturing, lighting, or object placement. Those come later.
+- Play other levels and games for inspiration
+- Limit your starting palette. When you begin, restrict yourself to a small set of textures and objects. This forces you to be creative with the basic geometry and prevents you from getting overwhelmed by options.
+- Establish key landmarks: Create a few distinct visual landmarks early on. These can act as navigational aids and help you maintain a sense of direction.
+- Playtest early and often. Test your level frequently, even in its rough form. This will help you identify flow problems early on and make adjustments.
+- Embrace iteration. Level design is an iterative process. Be prepared to change your layout, remove rooms, or redesign sections that aren't working.
 
 
 Happy building! 
