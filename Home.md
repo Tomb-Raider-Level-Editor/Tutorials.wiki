@@ -10,10 +10,26 @@ This wiki's aim is to be the go-to resource for everything related to TRLE, so i
 Below you will find many tutorials that have been sourced from various websites. The structure is based on Titak's indexing of TR forums tutorials, so special thanks to her!
 ## Basics
 - [Information guide](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Information-guide): Different TRLE tools and engines offer different capabilities, so it is up to you to choose what you want to work with. You will find a list of engines and editors to help you choose what you're looking for.
-- [Introductory tutorials](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Introductory-tutorials): These tutorials cover the usage of different editors to build a level.
+- [Resource links](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Introductory-tutorials): Links with helpful resources to download tools and assets.
 ## TRLE
 Below you will find pages listing tutorials specific to each tool.
-- [Tomb Editor](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Tomb-Editor:-Tutorial-Index)
+## Level Editors
+- [Next-Generation Level Editor (NGLE)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Next%E2%80%90Generation-Level-Editor:-Tutorial-Index)
+- [Tomb Editor (TE)](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Tomb-Editor:-Tutorial-Index)
+
+## Engines
+- TR4 (Vanilla TRLE)
+- TR Next-Generation (TRNG)
+- TRX
+- TombEngine (TEN)
+
+## Patchers
+- TR Engine Patcher (TREP)
+- FLexible Engine Patcher (FLEP)
+
+## Tools
+
+
 ### Essentials
 - [Making a Playable Folder](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Making-a-Playable-Folder)
 - [Building Atmosphere](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Building-Atmosphere)
