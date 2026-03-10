@@ -10,7 +10,7 @@ Actively being developed.
 - title link
 - title link
 
-pls categorize below stuff:
+pls categorize the stuff below:
 
 - [Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Exploring-the-TEN-workflow)
 - [Tomb Engine Beginners Tutorial - Full Playable Level](https://tombengine.com/docs/tomb-engine-beginners-tutorial-full-playable-level/)
