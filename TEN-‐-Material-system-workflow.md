@@ -29,11 +29,11 @@ This one may work together with specular map, and defines how blurry the specula
 ## Height map
 
 Defines the height of every pixel of your texture, with white parts being the highest level, and black parts being the lowest. It allows you to use quite fancy visual effect called parallax mapping. By assigning heightmap for your texture, you can make it pop, like a real 3D model, without actually remodeling the surface. Similar effect was used in remasters and it's extremely useful for ladders, brick walls or generally any carved out surfaces. However, due to technical limitations of the feature, you can't use it together with:
-Animated textures
-Double-sided textures
-Mirrored textures
-Floor surfaces which spawn footprints
-And bullet holes or explosion marks - these are disabled for parallax surfaces.
+- Animated textures
+- Double-sided textures
+- Mirrored textures
+- Floor surfaces which spawn footprints
+- And bullet holes or explosion marks - these are disabled for parallax surfaces.
 
 Parallax textures can't be seamlessly tiled, so, to avoid artifacts on edges, you must make sure that heightmap fades to white on texture edges. Parallax mapping is expensive, so you should use it sparingly in important places of your level. Don't slap it on every single sufrace of your rooms.
 
@@ -42,9 +42,9 @@ Parallax textures can't be seamlessly tiled, so, to avoid artifacts on edges, yo
 Defines "glowing" areas of your texture, which will always stay bright, even if surface is in the shadows. Additionally it creates a glowing effect around the surface. You can extensively use this map to simulate bright surfaces that emit light - TV screens, light bulbs and LEDs on control panels, lava, and many more. You can also use emissive maps in combination with video textures - just assign emissive map to a video texture placeholder frame in animated textures window.
 
 The next important element in the material editor is material type. At the moment, you can select three types of materials:
-Default. This is the standard textured surface without additional reflective properties.
-Reflective. This one uses screen-space reflection effect, similar to Golden Lara effect in original Tomb Raider 1. This reflection method has a drawback of being unstable on flat surfaces, such as room geometry.
-Skybox reflective. This one uses your skybox or horizon object for the reflection effect, and is generally more stable on any types of surfaces, including flat room geometry. You can safely use it for window or floor reflections as well.
+- Default. This is the standard textured surface without additional reflective properties.
+- Reflective. This one uses screen-space reflection effect, similar to Golden Lara effect in original Tomb Raider 1. This reflection method has a drawback of being unstable on flat surfaces, such as room geometry.
+- Skybox reflective. This one uses your skybox or horizon object for the reflection effect, and is generally more stable on any types of surfaces, including flat room geometry. You can safely use it for window or floor reflections as well.
 
 As mentioned before, if you will define reflective or skybox reflective material type, but won't define specular map, whole texture will be treated as reflective.
 
