@@ -22,6 +22,7 @@ This section usually showcases new TEN features and new TEN workflow tutorials
 - [Making Custom Font](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-Making-Custom-Fonts)
 - [TEN new pushable system](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-New-Pushable-System)
 - [Underwater Interactables Puzzles and Keys](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Underwater-Interactables,-Puzzles-and-Keys)
+- [TEN Material system workflow](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN-%E2%80%90-Material-system-workflow_
 
 ## Various setups
 - [Doppleganger setup](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-Doppelganger-setup)
