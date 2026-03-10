@@ -38,5 +38,6 @@ Below you will find pages listing tutorials specific to each tool.
 - [Building Atmosphere](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Building-Atmosphere)
 - [Building Gameplay](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Building-Gameplay)
 - [Beta Testing](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Beta-Testing)
+- [Builder's block and how to get around it (or over) it](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Builder's-Block-and-how-to-get-around-(or-over)-it)
 
 
