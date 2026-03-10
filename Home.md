@@ -33,6 +33,7 @@ Below you will find many tutorials that have been sourced from various websites.
 - More coming soon
 ## Tomb Engine
 - [Exploring the TEN workflow](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Exploring-the-TEN-workflow)
+- [Importing a TRNG level into TEN]https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Importing-a-TRNG-level-into-TEN
 - [How to start building a project and a new level](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-How-to-start-building-a-new-project,-a-new-level)
 - [Creating a WAD2 file for TEN](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN:-Creating-your-own-wad2-file)
 - [Node Editor Tutorial](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/TEN-%E2%80%90-Node-editor-Tutorial)
