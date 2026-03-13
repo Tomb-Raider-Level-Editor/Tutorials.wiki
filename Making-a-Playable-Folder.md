@@ -1,7 +1,20 @@
-**Written by George Maciver**
+**Written by George Maciver and edited by Klona**
 
 Putting together a playable folder is simple and recommended. It means anyone can download your game and simply unzip it, click and play. This is how you do it.
 
+# Automated TombIDE Method
+TombIDE, which comes with the Tomb Editor set of tools, organizes your level folders. After opening your project, click on the TombIDE icon on the top-left corner.
+<img width="376" height="223" alt="image" src="https://github.com/user-attachments/assets/9af01bc7-9db6-4994-902a-fa5b1dedf2d8" />
+
+Select the option to create the archive.
+<img width="392" height="210" alt="image" src="https://github.com/user-attachments/assets/34abc4d7-981d-4d5e-bab9-a70acbca7fc0" />
+
+You will get an option to add a readme text to it.
+<img width="784" height="589" alt="image" src="https://github.com/user-attachments/assets/d23aef2d-6775-471d-832c-8e129aea8b62" />
+
+When done, click on the Generate Archive button and select where to save it.
+
+# Manual OG TRLE Method
 First make a new folder on your desktop and call it whatever you like. Inside create two new folders named data and audio. These two folders must be named exactly the same as the data and audio folders in your TRLE folder. It has been known for audio folders renamed as Audio to cause problems as the game engine couldn't find the audio tracks to play in game.
 
 Place all your game audio music files into the audio folder in your new folder. Put your TR4 level files into the data folder along with your logopak file and title.TR4 file. Without the logopak and title TR4 your game will not work.
