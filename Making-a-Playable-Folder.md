@@ -4,12 +4,15 @@ Putting together a playable folder is simple and recommended. It means anyone ca
 
 # Automated TombIDE Method
 TombIDE, which comes with the Tomb Editor set of tools, organizes your level folders. After opening your project, click on the TombIDE icon on the top-left corner.
+
 <img width="376" height="223" alt="image" src="https://github.com/user-attachments/assets/9af01bc7-9db6-4994-902a-fa5b1dedf2d8" />
 
 Select the option to create the archive.
+
 <img width="392" height="210" alt="image" src="https://github.com/user-attachments/assets/34abc4d7-981d-4d5e-bab9-a70acbca7fc0" />
 
 You will get an option to add a readme text to it.
+
 <img width="784" height="589" alt="image" src="https://github.com/user-attachments/assets/d23aef2d-6775-471d-832c-8e129aea8b62" />
 
 When done, click on the Generate Archive button and select where to save it.
