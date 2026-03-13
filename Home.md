@@ -11,6 +11,8 @@ Below you will find many tutorials that have been sourced from various websites.
 ## Basics
 - [Information guide](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Information-guide): Different TRLE tools and engines offer different capabilities, so it is up to you to choose what you want to work with. You will find a list of engines and editors to help you choose what you're looking for.
 - [Resource links](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Resource-links): Links with helpful resources to download tools and assets.
+
+## Essentials
 - [Making a Playable Folder](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Making-a-Playable-Folder)
 - [Beta Testing](https://github.com/Tomb-Raider-Level-Editor/Tutorials/wiki/Beta-Testing)
 
