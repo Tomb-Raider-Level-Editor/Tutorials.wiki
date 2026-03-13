@@ -3,7 +3,9 @@
 Putting together a playable folder is simple and recommended. It means anyone can download your game and simply unzip it, click and play. This is how you do it.
 
 # Automated TombIDE Method
-TombIDE, which comes with the Tomb Editor set of tools, organizes your level folders. After opening your project, click on the TombIDE icon on the top-left corner.
+TombIDE, which comes with the Tomb Editor set of tools, organizes your level folders and can create a complete archive with all necessary files to play the level.
+
+After opening your project, click on the TombIDE icon on the top-left corner.
 
 <img width="376" height="223" alt="image" src="https://github.com/user-attachments/assets/9af01bc7-9db6-4994-902a-fa5b1dedf2d8" />
 
